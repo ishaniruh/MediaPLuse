@@ -14,8 +14,7 @@ __pycache__/
 # IDE
 .vscode/
 
-# Database
-data/mediapulse.db
+
 
 # OS files
 .DS_Store
