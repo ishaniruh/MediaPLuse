@@ -5,7 +5,7 @@ import streamlit as st
 import plotly.express as px
 
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://mediapulse-api-mvdc.onrender.com"
 
 st.set_page_config(
     page_title="MediaPulse | Audience Analytics",
@@ -18,7 +18,7 @@ st.set_page_config(
 def api_get(endpoint):
     response = requests.get(
         f"{API_URL}{endpoint}",
-        timeout=15
+        timeout=60
     )
     response.raise_for_status()
     return response.json()
