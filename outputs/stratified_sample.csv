@@ -1,0 +1,1002 @@
+event_id,viewer_id,content_id,title,content_type,genre,viewing_date,region,age_group,device,watch_duration_minutes,content_duration_minutes,completion_rate,is_weekend,platform
+33668,3292,s4223,Moshe Kasher: Live in Oakland,Movie,Stand-Up Comedy,2025-12-08,North,18-24,Tablet,45.0,80,0.56,False,Netflix
+32715,3899,s678,Schitt's Creek,TV Show,TV Comedies,2025-06-17,South,18-24,Laptop,7.0,20,0.35,False,Netflix
+34561,1471,s3653,"¡Ay, mi madre!",Movie,Comedies,2025-12-21,North,18-24,Laptop,75.0,170,0.44,True,Netflix
+38700,2899,s1157,A Week Away,Movie,Children & Family Movies,2025-01-15,South,18-24,Tablet,64.0,177,0.36,False,Netflix
+7128,983,s5017,Trailer Park Boys Live at the North Pole,Movie,Movies,2025-01-07,North,18-24,Smart TV,58.0,132,0.44,False,Netflix
+15704,4245,s6962,Here Alone,Movie,Horror Movies,2025-10-13,South,18-24,Mobile,68.0,158,0.43,False,Netflix
+24690,4038,s450,The Twilight Saga: Eclipse,Movie,Dramas,2025-02-03,West,18-24,Mobile,60.0,61,0.98,False,Netflix
+16403,1332,s4857,Dance & Sing with True,TV Show,Kids' TV,2025-03-18,East,18-24,Tablet,45.0,54,0.83,False,Netflix
+5671,573,s2351,Woodshock,Movie,Dramas,2025-07-30,Central,18-24,Smart TV,157.0,175,0.9,False,Netflix
+12510,1960,s5156,Trailer Park Boys: Out of the Park: USA,TV Show,International TV Shows,2025-12-29,South,18-24,Smart TV,43.0,70,0.61,False,Netflix
+29508,747,s183,Welcome Home Roscoe Jenkins,Movie,Comedies,2025-01-30,South,18-24,Mobile,57.0,97,0.59,False,Netflix
+43943,4378,s4825,Club de Cuervos Presents: The Ballad of Hugo Sánchez,TV Show,International TV Shows,2025-08-04,South,18-24,Laptop,22.0,60,0.37,False,Netflix
+3700,1340,s4172,The Perfect Match,TV Show,International TV Shows,2025-12-05,North,18-24,Laptop,19.0,22,0.86,False,Netflix
+20312,4798,s7512,Mortified Nation,Movie,Documentaries,2025-09-15,South,18-24,Smart TV,31.0,93,0.33,False,Netflix
+45270,2896,s4960,First Match,Movie,Dramas,2025-11-17,West,18-24,Laptop,33.0,102,0.32,False,Netflix
+17318,448,s4117,Velvet Colección,TV Show,International TV Shows,2025-09-24,Central,18-24,Smart TV,29.0,68,0.43,False,Netflix
+22629,4815,s702,Red Snow,Movie,Dramas,2025-08-12,East,18-24,Tablet,22.0,70,0.31,False,Netflix
+20415,2768,s874,Ahaan,Movie,Dramas,2025-04-13,West,18-24,Mobile,53.0,106,0.5,True,Netflix
+40236,3723,s3035,Giri / Haji,TV Show,British TV Shows,2025-09-23,North,18-24,Smart TV,17.0,67,0.25,False,Netflix
+30178,4505,s3116,The First Lady,Movie,Dramas,2025-12-27,West,18-24,Laptop,147.0,171,0.86,True,Netflix
+23636,1491,s2449,Kalek Shanab,Movie,Comedies,2025-09-22,East,18-24,Mobile,38.0,112,0.34,False,Netflix
+11825,2609,s2006,Lara and the Beat,Movie,Dramas,2025-12-29,North,18-24,Tablet,42.0,76,0.55,False,Netflix
+11636,3404,s2127,What's Your Raashee?,Movie,Comedies,2025-10-13,West,18-24,Mobile,97.0,136,0.71,False,Netflix
+33601,1533,s2559,Si Doel the Movie,Movie,Dramas,2025-07-14,East,18-24,Smart TV,59.0,112,0.53,False,Netflix
+14323,3916,s3497,Manmadhudu 2,Movie,Comedies,2025-11-19,South,18-24,Laptop,92.0,98,0.94,False,Netflix
+33297,4008,s7280,Learning Time with Timmy,TV Show,British TV Shows,2025-08-21,West,18-24,Smart TV,65.0,82,0.79,False,Netflix
+36722,1759,s7613,NOVA: Killer Volcanoes,Movie,Documentaries,2025-03-16,South,18-24,Mobile,62.0,124,0.5,True,Netflix
+29236,2523,s826,Dirty John,TV Show,Crime TV Shows,2025-01-23,South,18-24,Smart TV,60.0,62,0.97,False,Netflix
+24344,2777,s6866,Golden Time,Movie,International Movies,2025-12-11,East,18-24,Mobile,101.0,115,0.88,False,Netflix
+22496,788,s8585,Three,Movie,Action & Adventure,2025-11-06,Central,18-24,Laptop,40.0,74,0.54,False,Netflix
+15446,786,s1451,Eddie Murphy: Raw,Movie,Stand-Up Comedy,2025-09-03,West,18-24,Tablet,97.0,122,0.8,False,Netflix
+44095,875,s6688,Emelie,Movie,Horror Movies,2025-01-27,Central,18-24,Tablet,132.0,146,0.9,False,Netflix
+7287,843,s355,The Last Boy Scout,Movie,Action & Adventure,2025-07-09,Central,18-24,Laptop,120.0,170,0.71,False,Netflix
+530,3280,s1640,Heartbreak High,TV Show,International TV Shows,2025-06-08,South,18-24,Laptop,38.0,60,0.63,True,Netflix
+41494,1272,s6987,Holy Man 2,Movie,Comedies,2025-08-22,South,18-24,Mobile,58.0,34,1.0,False,Netflix
+3245,82,s3099,Fireworks,Movie,Anime Features,2025-10-11,South,18-24,Tablet,43.0,60,0.72,True,Netflix
+48436,4705,s6812,Frozen Planet: On Thin Ice,Movie,Movies,2025-02-07,East,18-24,Tablet,73.0,159,0.46,False,Netflix
+48570,2943,s3354,Zoé: Panoramas,Movie,Documentaries,2025-05-18,West,18-24,Smart TV,22.0,45,0.49,True,Netflix
+31361,1122,s2021,Dhh,Movie,Children & Family Movies,2025-10-14,Central,18-24,Smart TV,105.0,128,0.82,False,Netflix
+27772,4711,s4439,Ghanchakkar,Movie,Comedies,2025-05-13,Central,18-24,Tablet,15.0,38,0.39,False,Netflix
+1707,2128,s99,Octonauts: Above & Beyond,TV Show,British TV Shows,2025-12-18,North,18-24,Smart TV,15.0,59,0.25,False,Netflix
+42081,3623,s6224,Balu Mahi,Movie,International Movies,2025-11-27,North,18-24,Smart TV,52.0,149,0.35,False,Netflix
+12507,2994,s7322,Liv and Maddie,TV Show,Kids' TV,2025-12-25,East,18-24,Mobile,71.0,80,0.89,False,Netflix
+15496,4756,s325,44 Cats,TV Show,Kids' TV,2025-02-28,Central,18-24,Mobile,32.0,40,0.8,False,Netflix
+16246,703,s178,The Guns of Navarone,Movie,Action & Adventure,2025-07-03,Central,18-24,Tablet,48.0,67,0.72,False,Netflix
+576,1316,s3431,Insatiable,TV Show,TV Comedies,2025-07-25,Central,18-24,Smart TV,62.0,86,0.72,False,Netflix
+12730,4798,s3984,ReMastered: The Miami Showband Massacre,Movie,Documentaries,2025-12-07,South,18-24,Laptop,34.0,93,0.37,True,Netflix
+34326,392,s7232,Krish Trish and Baltiboy: Oversmartness Never Pays,Movie,Children & Family Movies,2025-07-31,South,18-24,Smart TV,58.0,152,0.38,False,Netflix
+43657,1759,s6839,Geronimo Stilton,TV Show,Kids' TV,2025-05-24,Unknown,18-24,Laptop,52.0,63,0.83,True,Netflix
+11576,3415,s6218,Badha,Movie,Dramas,2025-09-30,West,18-24,Tablet,43.0,134,0.32,False,Netflix
+16618,4344,s512,Chelsea,TV Show,Stand-Up Comedy & Talk Shows,2025-04-17,West,18-24,Tablet,19.0,19,1.0,False,Netflix
+14835,4309,s5509,Casting JonBenet,Movie,Documentaries,2025-06-17,East,18-24,Smart TV,55.0,170,0.32,False,Netflix
+23835,1666,s6587,Deep Undercover Collection,TV Show,Crime TV Shows,2025-01-03,South,18-24,Laptop,59.0,61,0.97,False,Netflix
+21176,1332,s2668,Babamın Ceketi,Movie,Comedies,2025-07-28,East,18-24,Tablet,99.0,139,0.71,False,Netflix
+47107,1970,s1808,Exes Baggage,Movie,Dramas,2025-12-19,East,18-24,Laptop,69.0,147,0.47,False,Netflix
+25885,2734,s5102,Fun Mom Dinner,Movie,Comedies,2025-01-03,East,18-24,Laptop,11.0,30,0.37,False,Netflix
+39469,1362,s1955,Sneakerheads,TV Show,TV Comedies,2025-10-09,West,18-24,Laptop,10.0,39,0.26,False,Netflix
+2618,4424,s7733,Peter Rabbit,Movie,Children & Family Movies,2025-03-23,East,18-24,Smart TV,166.0,174,0.95,True,Netflix
+14560,4456,s5504,JFK: The Making of a President,Movie,Documentaries,2025-05-26,East,18-24,Smart TV,56.0,153,0.37,False,Netflix
+226,1856,s6629,Don't Crack Under Pressure II,Movie,Action & Adventure,2025-02-21,East,18-24,Laptop,82.0,130,0.63,False,Netflix
+35750,2577,s7472,Mission Control: The Unsung Heroes of Apollo,Movie,Documentaries,2025-10-23,West,18-24,Tablet,22.0,44,0.5,False,Netflix
+33709,3795,s6781,For the Birds,Movie,Documentaries,2025-10-29,Unknown,18-24,Laptop,32.0,57,0.56,False,Netflix
+21780,3567,s1606,Check The Store Next Door: The Next Chapter,TV Show,International TV Shows,2025-02-23,West,18-24,Laptop,41.0,45,0.91,True,Netflix
+6282,4179,s3454,Raising Dion,TV Show,Kids' TV,2025-08-15,Central,18-24,Laptop,14.0,56,0.25,False,Netflix
+41263,532,s3243,Narcoworld: Dope Stories,TV Show,Crime TV Shows,2025-11-26,West,18-24,Smart TV,53.0,58,0.91,False,Netflix
+5640,2766,s1807,Cadaver,Movie,Horror Movies,2025-11-02,South,18-24,Mobile,59.0,128,0.46,True,Netflix
+1557,3807,s195,Deadly Sins,TV Show,International TV Shows,2025-03-06,Unknown,18-24,Mobile,25.0,55,0.45,False,Netflix
+39161,1525,s4745,SWORDGAI The Animation,TV Show,Anime Series,2025-11-29,South,18-24,Mobile,34.0,48,0.71,True,Netflix
+21513,1288,s3068,"Nisman: The Prosecutor, the President, and the Spy",TV Show,Crime TV Shows,2025-11-09,West,18-24,Tablet,26.0,41,0.63,True,Netflix
+23015,2436,s1081,New Gods: Nezha Reborn,Movie,Action & Adventure,2025-08-09,Central,18-24,Tablet,57.0,81,0.7,True,Netflix
+4357,4550,s4468,Gun City,Movie,Dramas,2025-11-27,Central,18-24,Mobile,64.0,70,0.91,False,Netflix
+3321,927,s4751,El Chapo,TV Show,Crime TV Shows,2025-09-15,East,18-24,Mobile,30.0,42,0.71,False,Netflix
+36608,2318,s6575,De Film van Dylan Haegens,Movie,Comedies,2025-03-07,South,18-24,Tablet,89.0,131,0.68,False,Netflix
+47905,2764,s7802,Pukar,Movie,Action & Adventure,2025-06-16,South,18-24,Tablet,57.0,92,0.62,False,Netflix
+13897,2834,s3516,Surviving R. Kelly,TV Show,Crime TV Shows,2025-11-20,North,18-24,Laptop,37.0,62,0.6,False,Netflix
+34553,3929,s1793,Guillermo Vilas: Settling the Score,Movie,Documentaries,2025-11-23,Central,18-24,Smart TV,26.0,102,0.25,True,Netflix
+3979,3587,s1811,The Hummingbird Project,Movie,Dramas,2025-10-22,North,18-24,Tablet,45.0,69,0.65,False,Netflix
+41627,750,s4448,Katt Williams: The Pimp Chronicles: Pt. 1,Movie,Stand-Up Comedy,2025-12-27,West,18-24,Laptop,58.0,50,1.0,True,Netflix
+8679,3587,s4046,The Hard Way,Movie,Action & Adventure,2025-08-04,North,18-24,Tablet,63.0,114,0.55,False,Netflix
+41156,1076,s8336,The Green Hornet,Movie,Action & Adventure,2025-01-01,West,18-24,Laptop,33.0,111,0.3,False,Netflix
+10288,3851,s6487,Cirque du Freak: The Vampire's Assistant,Movie,Action & Adventure,2025-05-26,North,18-24,Mobile,29.0,73,0.4,False,Netflix
+47662,4486,s7581,Newtown,Movie,Documentaries,2025-07-03,West,18-24,Tablet,40.0,91,0.44,False,Netflix
+38520,2770,s5243,Justice in the City,TV Show,International TV Shows,2025-02-13,Central,18-24,Laptop,67.0,72,0.93,False,Netflix
+32252,2287,s5865,"Crouching Tiger, Hidden Dragon: Sword of Destiny",Movie,Action & Adventure,2025-06-06,Central,18-24,Laptop,72.0,75,0.96,False,Netflix
+15805,84,s5175,Glitter Force Doki Doki,TV Show,Anime Series,2025-08-30,West,18-24,Mobile,20.0,24,0.83,True,Netflix
+25381,2870,s5019,Trailer Park Boys: Say Goodnight to the Bad Guys,Movie,Comedies,2025-09-28,West,18-24,Laptop,50.0,68,0.74,True,Netflix
+10364,1955,s4575,Judge Singh LLB,Movie,Comedies,2025-03-19,West,18-24,Mobile,63.0,166,0.38,False,Netflix
+34482,2182,s6398,Cabin Fever,Movie,Horror Movies,2025-12-13,West,18-24,Mobile,82.0,139,0.59,True,Netflix
+42404,4942,s589,Rainbow Rangers,TV Show,Kids' TV,2025-06-05,Central,18-24,Laptop,28.0,90,0.31,False,Netflix
+23047,2590,s292,SHAMAN KING,TV Show,Anime Series,2025-10-31,North,18-24,Mobile,24.0,45,0.53,False,Netflix
+1297,4182,s4150,Paprika,TV Show,Kids' TV,2025-03-19,West,18-24,Tablet,11.0,46,0.24,False,Netflix
+34231,1557,s7644,Oh My Ghost 2,Movie,Comedies,2025-06-28,East,18-24,Mobile,87.0,133,0.65,True,Netflix
+31750,431,s5979,Şubat,TV Show,Crime TV Shows,2025-12-29,South,18-24,Smart TV,37.0,48,0.77,False,Netflix
+10774,4111,s8420,"The Memphis Belle: A Story of a
+Flying Fortress",Movie,Classic Movies,2025-02-12,West,18-24,Smart TV,66.0,150,0.44,False,Netflix
+43865,630,s3717,Forest of Piano,TV Show,Anime Series,2025-10-30,East,18-24,Laptop,22.0,83,0.27,False,Netflix
+23613,1502,s1343,Space Sweepers,Movie,Action & Adventure,2025-10-12,South,18-24,Mobile,44.0,51,0.86,True,Netflix
+44581,2966,s8027,Sinister Circle,Movie,Horror Movies,2025-02-12,East,18-24,Laptop,36.0,55,0.65,False,Netflix
+8877,890,s7823,Raiders!: The Story of the Greatest Fan Film Ever Made,Movie,Documentaries,2025-09-02,East,18-24,Tablet,47.0,130,0.36,False,Netflix
+43297,2176,s262,The Secret Diary of an Exchange Student,Movie,Comedies,2025-02-19,West,18-24,Smart TV,80.0,90,0.89,False,Netflix
+35051,3160,s3900,Music Teacher,Movie,Dramas,2025-09-08,East,18-24,Smart TV,46.0,113,0.41,False,Netflix
+40289,3237,s7107,"It's Okay, Buddy",Movie,Comedies,2025-06-22,East,18-24,Smart TV,98.0,168,0.58,True,Netflix
+12483,1228,s4593,Naan Sigappu Manithan,Movie,Action & Adventure,2025-07-20,North,18-24,Tablet,92.0,100,0.92,True,Netflix
+25057,4485,s931,Due Date,Movie,Action & Adventure,2025-02-15,East,18-24,Mobile,49.0,64,0.77,True,Netflix
+46370,4422,s4621,Lessons from a School Shooting: Notes from Dunblane,Movie,Documentaries,2025-12-29,North,18-24,Smart TV,79.0,116,0.68,False,Netflix
+6049,3880,s5734,Norman Lear: Just Another Version of You,Movie,Documentaries,2025-04-06,Central,18-24,Smart TV,35.0,38,0.92,True,Netflix
+33600,4710,s4786,Sommore: Chandelier Status,Movie,Stand-Up Comedy,2025-12-13,Unknown,18-24,Tablet,33.0,113,0.29,True,Netflix
+35885,999,s4718,Dinotrux Supercharged,TV Show,Kids' TV,2025-05-16,North,18-24,Laptop,19.0,28,0.68,False,Netflix
+2885,4279,s7209,King's Ransom,Movie,Action & Adventure,2025-03-02,West,18-24,Tablet,29.0,30,0.97,True,Netflix
+28389,2529,s2095,Lingua Franca,Movie,Dramas,2025-05-01,West,18-24,Mobile,28.0,50,0.56,False,Netflix
+38039,2559,s7163,Kabali (Hindi Version),Movie,Action & Adventure,2025-09-19,Central,18-24,Smart TV,133.0,138,0.96,False,Netflix
+45315,4340,s899,Dear Affy,Movie,Comedies,2025-03-03,North,18-24,Laptop,95.0,122,0.78,False,Netflix
+32897,1653,s86,Pokémon Master Journeys: The Series,TV Show,Anime Series,2025-04-27,Central,18-24,Mobile,72.0,81,0.89,True,Netflix
+21888,2824,s3757,Oprah Presents When They See Us Now,Movie,Documentaries,2025-03-24,South,18-24,Tablet,36.0,134,0.27,False,Netflix
+31371,1753,s5435,Magic Phone,TV Show,International TV Shows,2025-12-14,East,18-24,Mobile,30.0,50,0.6,True,Netflix
+19722,244,s631,Killing Them Softly,Movie,Dramas,2025-10-17,East,18-24,Mobile,47.0,65,0.72,False,Netflix
+30186,2542,s816,The Girl King,Movie,Dramas,2025-05-26,South,18-24,Mobile,34.0,58,0.59,False,Netflix
+41720,3054,s4719,Like Father,Movie,Comedies,2025-09-25,North,18-24,Laptop,69.0,95,0.73,False,Netflix
+48091,1896,s6603,Devrai,Movie,Dramas,2025-08-14,Unknown,18-24,Smart TV,58.0,53,1.0,False,Netflix
+49423,1652,s5956,Splatter,Movie,Horror Movies,2025-07-03,East,18-24,Laptop,37.0,109,0.34,False,Netflix
+19254,4265,s3768,Rock My Heart,Movie,Children & Family Movies,2025-05-31,East,18-24,Tablet,19.0,44,0.43,True,Netflix
+21878,4523,s3479,Mo Gilligan: Momentum,Movie,Stand-Up Comedy,2025-01-18,East,18-24,Laptop,58.0,114,0.51,True,Netflix
+9009,4382,s1049,Power Players,TV Show,Kids' TV,2025-07-07,East,18-24,Mobile,19.0,48,0.4,False,Netflix
+17477,3018,s5813,Caught on Camera,TV Show,British TV Shows,2025-03-09,South,18-24,Smart TV,46.0,84,0.55,True,Netflix
+2593,3595,s3559,Million Pound Menu,TV Show,British TV Shows,2025-02-17,Central,18-24,Laptop,24.0,29,0.83,False,Netflix
+34297,777,s1091,Story of Kale: When Someone's in Love,Movie,Dramas,2025-11-21,North,18-24,Mobile,113.0,164,0.69,False,Netflix
+25753,2025,s660,Bangkok Love Stories: Innocence,TV Show,International TV Shows,2025-04-26,Central,18-24,Tablet,16.0,18,0.89,True,Netflix
+47479,2252,s2369,Cairo Station,Movie,Classic Movies,2025-12-15,East,18-24,Mobile,63.0,75,0.84,False,Netflix
+15763,4568,s3697,Record of Grancrest War,TV Show,Anime Series,2025-05-09,North,18-24,Smart TV,39.0,46,0.85,False,Netflix
+46051,4907,s3179,Wives on Strike,Movie,Comedies,2025-07-11,South,18-24,Mobile,37.0,90,0.41,False,Netflix
+33983,2604,s8396,The Little Prince,Movie,Children & Family Movies,2025-01-10,Central,18-24,Laptop,27.0,71,0.38,False,Netflix
+21451,112,s3737,Fate/Zero,TV Show,Anime Series,2025-11-18,West,18-24,Mobile,14.0,40,0.35,False,Netflix
+45350,2733,s1670,If Anything Happens I Love You,Movie,Dramas,2025-02-04,South,18-24,Tablet,98.0,151,0.65,False,Netflix
+9265,412,s7858,Resident Evil: Afterlife,Movie,Action & Adventure,2025-11-16,South,18-24,Tablet,8.0,30,0.27,True,Netflix
+23815,2753,s7805,Pusher,Movie,Action & Adventure,2025-10-09,South,18-24,Mobile,27.0,34,0.79,False,Netflix
+11569,141,s1937,Welcome to Sudden Death,Movie,Action & Adventure,2025-12-10,North,18-24,Mobile,43.0,170,0.25,False,Netflix
+17734,3079,s491,Elize Matsunaga: Once Upon a Crime,TV Show,Crime TV Shows,2025-05-05,Central,18-24,Laptop,26.0,48,0.54,False,Netflix
+11995,571,s4699,To All the Boys I’ve Loved Before,Movie,Comedies,2025-07-09,Unknown,18-24,Tablet,111.0,133,0.83,False,Netflix
+40055,474,s7381,Mahabharat,Movie,Action & Adventure,2025-12-11,South,18-24,Mobile,40.0,160,0.25,False,Netflix
+42704,1661,s2669,Earth and Blood,Movie,Dramas,2025-06-28,West,18-24,Tablet,32.0,80,0.4,True,Netflix
+24843,4694,s2966,No Game No Life,TV Show,Anime Series,2025-01-25,West,18-24,Mobile,27.0,68,0.4,True,Netflix
+29995,4646,s1339,Hache,TV Show,Crime TV Shows,2025-02-27,South,18-24,Laptop,5.0,18,0.28,False,Netflix
+23061,3700,s8635,Troy: The Odyssey,Movie,Action & Adventure,2025-01-12,South,18-24,Smart TV,37.0,67,0.55,True,Netflix
+23101,4523,s5663,Crazyhead,TV Show,British TV Shows,2025-04-17,East,18-24,Mobile,51.0,77,0.66,False,Netflix
+8769,2197,s3962,Pablo,TV Show,British TV Shows,2025-10-03,East,18-24,Laptop,17.0,48,0.35,False,Netflix
+37633,4576,s838,Ragnarok,TV Show,International TV Shows,2025-03-19,Central,18-24,Smart TV,17.0,29,0.59,False,Netflix
+2056,2731,s2069,Felipe Esparza: Bad Decisions,TV Show,Stand-Up Comedy & Talk Shows,2025-04-06,South,18-24,Laptop,29.0,42,0.69,True,Netflix
+34185,1517,s882,I Am All Girls,Movie,Dramas,2025-07-01,West,18-24,Laptop,62.0,148,0.42,False,Netflix
+27596,2132,s2797,Ultras,Movie,Dramas,2025-07-08,North,18-24,Mobile,15.0,31,0.48,False,Netflix
+16405,4590,s4017,Turn Up Charlie,TV Show,British TV Shows,2025-08-26,North,18-24,Tablet,37.0,74,0.5,False,Netflix
+19401,738,s5943,A Stoning in Fulham County,Movie,Dramas,2025-02-22,East,18-24,Tablet,16.0,64,0.25,True,Netflix
+12444,2889,s3770,Super Monsters Monster Pets,TV Show,Kids' TV,2025-05-21,West,18-24,Mobile,4.0,19,0.21,False,Netflix
+19952,2008,s6795,Frances Ha,Movie,Comedies,2025-01-17,North,18-24,Mobile,83.0,174,0.48,False,Netflix
+47732,1230,s8030,Skin Trade,Movie,Action & Adventure,2025-04-22,South,18-24,Smart TV,119.0,138,0.86,False,Netflix
+4760,2403,s4783,The Legacy of a Whitetail Deer Hunter,Movie,Action & Adventure,2025-11-04,West,18-24,Mobile,79.0,125,0.63,False,Netflix
+40719,2246,s6992,Honey: Rise Up and Dance,Movie,Dramas,2025-03-25,North,18-24,Smart TV,157.0,161,0.98,False,Netflix
+10061,2753,s8402,The Longest Yard,Movie,Classic Movies,2025-08-21,South,18-24,Smart TV,70.0,148,0.47,False,Netflix
+35089,222,s2919,The Ghost and the Tout,Movie,Comedies,2025-03-30,Central,18-24,Mobile,66.0,93,0.71,True,Netflix
+14601,1590,s5004,Ravenous,Movie,Horror Movies,2025-01-16,East,18-24,Laptop,50.0,68,0.74,False,Netflix
+48499,1326,s7357,Loving Annabelle,Movie,Dramas,2025-06-27,North,18-24,Smart TV,54.0,180,0.3,False,Netflix
+47750,3061,s8015,Sicilian Ghost Story,Movie,Dramas,2025-06-28,South,18-24,Tablet,17.0,63,0.27,True,Netflix
+27465,1565,s3582,MINDHUNTER,TV Show,Crime TV Shows,2025-03-06,North,18-24,Laptop,29.0,44,0.66,False,Netflix
+29551,1319,s2804,Lu Over the Wall,Movie,Anime Features,2025-11-09,Central,18-24,Smart TV,18.0,63,0.29,True,Netflix
+12552,4474,s934,Hachi: A Dog's Tale,Movie,Children & Family Movies,2025-11-29,North,18-24,Mobile,74.0,170,0.44,True,Netflix
+2719,4550,s2445,Cardcaptor Sakura,TV Show,Anime Series,2025-10-06,Central,18-24,Mobile,45.0,47,0.96,False,Netflix
+36692,1864,s7301,Life on Location,TV Show,British TV Shows,2025-11-13,West,18-24,Tablet,31.0,57,0.54,False,Netflix
+39093,3855,s3318,Big Time Movie,Movie,Children & Family Movies,2025-12-11,North,18-24,Smart TV,105.0,111,0.95,False,Netflix
+44511,4462,s6955,Hell and Back,Movie,Action & Adventure,2025-12-15,East,18-24,Mobile,33.0,62,0.53,False,Netflix
+18505,4336,s6202,Avicii: True Stories,Movie,Documentaries,2025-11-09,Central,18-24,Smart TV,58.0,101,0.57,True,Netflix
+597,4340,s6779,For Greater Glory,Movie,Dramas,2025-04-10,North,18-24,Smart TV,63.0,71,0.89,False,Netflix
+29039,2876,s3082,How High 2,Movie,Comedies,2025-10-08,Central,18-24,Smart TV,30.0,122,0.25,False,Netflix
+44028,4111,s8318,The Gathering,Movie,Comedies,2025-11-15,West,18-24,Tablet,30.0,107,0.28,True,Netflix
+11533,2395,s1455,Good Hair,Movie,Documentaries,2025-10-14,Central,18-24,Tablet,27.0,41,0.66,False,Netflix
+5890,3194,s7854,Remember,Movie,Action & Adventure,2025-11-02,North,18-24,Mobile,43.0,77,0.56,True,Netflix
+12318,1383,s8301,The First Temptation of Christ,Movie,Comedies,2025-11-10,South,18-24,Mobile,68.0,90,0.76,False,Netflix
+29507,3931,s7409,Married at First Sight,TV Show,Reality TV,2025-03-21,Central,18-24,Laptop,14.0,24,0.58,False,Netflix
+46255,1657,s3268,Guna 369,Movie,Action & Adventure,2025-10-04,East,18-24,Tablet,28.0,83,0.34,True,Netflix
+43763,4639,s7545,"My Schoolmate, the Barbarian",Movie,Action & Adventure,2025-08-20,North,18-24,Mobile,73.0,132,0.55,False,Netflix
+8385,4070,s5433,"Oh, Hello On Broadway",Movie,Stand-Up Comedy,2025-05-21,North,18-24,Tablet,139.0,159,0.87,False,Netflix
+10152,3314,s5510,Jumping Girl,TV Show,International TV Shows,2025-06-23,South,18-24,Smart TV,45.0,58,0.78,False,Netflix
+26509,2945,s5452,Jackie: A Tale of Two Sisters,Movie,Documentaries,2025-06-23,East,18-24,Laptop,52.0,73,0.71,False,Netflix
+41547,3181,s7566,Natsamrat - Asa Nat Hone Nahi,Movie,Dramas,2025-05-17,Central,18-24,Tablet,16.0,31,0.52,True,Netflix
+10630,4245,s2218,Fear City: New York vs The Mafia,TV Show,Crime TV Shows,2025-11-20,South,18-24,Smart TV,8.0,23,0.35,False,Netflix
+41005,1316,s1333,ICarly,TV Show,Kids' TV,2025-12-01,Central,18-24,Smart TV,11.0,45,0.24,False,Netflix
+37535,1316,s8080,Staged Killer,Movie,Thrillers,2025-01-14,Central,18-24,Mobile,80.0,112,0.71,False,Netflix
+48929,4378,s6865,Gol Maal,Movie,Classic Movies,2025-12-15,South,18-24,Laptop,121.0,167,0.72,False,Netflix
+7435,3527,s4439,Ghanchakkar,Movie,Comedies,2025-04-05,South,18-24,Mobile,132.0,167,0.79,True,Netflix
+36775,3525,s5927,E-Team,Movie,Documentaries,2025-11-04,Unknown,18-24,Tablet,95.0,120,0.79,False,Netflix
+16028,2451,s1016,American Me,Movie,Dramas,2025-09-01,Central,18-24,Smart TV,138.0,153,0.9,False,Netflix
+30337,1649,s2422,Merry Men 2: Another Mission,Movie,Comedies,2025-11-22,Central,18-24,Tablet,54.0,153,0.35,True,Netflix
+14343,2817,s8694,Walking Out,Movie,Dramas,2025-06-18,North,18-24,Mobile,33.0,42,0.79,False,Netflix
+25337,385,s1724,Bakugan: Armored Alliance,TV Show,Anime Series,2025-10-06,South,18-24,Smart TV,35.0,75,0.47,False,Netflix
+45092,374,s6267,Beavis and Butt-head Do America,Movie,Comedies,2025-12-21,North,18-24,Mobile,55.0,66,0.83,True,Netflix
+3838,4443,s8783,Yoga Hosers,Movie,Comedies,2025-11-17,Central,18-24,Mobile,78.0,141,0.55,False,Netflix
+42248,2069,s3734,Adam Devine: Best Time of Our Lives,Movie,Stand-Up Comedy,2025-03-19,East,18-24,Mobile,117.0,165,0.71,False,Netflix
+18561,2322,s7263,Lady in the Water,Movie,Sci-Fi & Fantasy,2025-08-17,South,18-24,Smart TV,51.0,107,0.48,True,Netflix
+27082,4506,s3192,Dead Kids,Movie,Dramas,2025-05-13,East,18-24,Tablet,26.0,73,0.36,False,Netflix
+30841,2322,s7828,Ram Teri Ganga Maili,Movie,Classic Movies,2025-01-26,South,18-24,Mobile,56.0,62,0.9,True,Netflix
+33809,2278,s6637,Doubles Cause Troubles,Movie,Action & Adventure,2025-06-01,North,25-34,Tablet,87.0,152,0.57,True,Netflix
+36838,220,s681,The Last Dance,TV Show,Docuseries,2025-11-12,Central,25-34,Laptop,78.0,84,0.93,False,Netflix
+5508,1312,s2498,I Will Follow,Movie,Dramas,2025-06-16,North,25-34,Tablet,84.0,177,0.47,False,Netflix
+8426,31,s3055,Breaking the Bank,Movie,Comedies,2025-11-06,North,25-34,Mobile,103.0,175,0.59,False,Netflix
+41621,2724,s4345,Oddbods: The Festive Menace,Movie,Movies,2025-10-17,North,25-34,Smart TV,103.0,152,0.68,False,Netflix
+154,894,s1407,Penguins of Madagascar: The Movie,Movie,Children & Family Movies,2025-02-25,North,25-34,Tablet,65.0,76,0.86,False,Netflix
+15168,1265,s4058,Northern Rescue,TV Show,TV Dramas,2025-06-10,East,25-34,Laptop,51.0,75,0.68,False,Netflix
+41602,1623,s639,Sex/Life,TV Show,Romantic TV Shows,2025-02-25,Central,25-34,Tablet,14.0,18,0.78,False,Netflix
+24829,3168,s6921,Happy Hunting,Movie,Horror Movies,2025-01-13,North,25-34,Smart TV,26.0,31,0.84,False,Netflix
+18568,4713,s1844,Unfriended,Movie,Horror Movies,2025-09-30,East,25-34,Mobile,85.0,99,0.86,False,Netflix
+21998,3345,s3432,The Bling Lagosians,Movie,Dramas,2025-12-11,Central,25-34,Smart TV,111.0,167,0.66,False,Netflix
+32065,1692,s2894,Passion. Panache. Pep,TV Show,International TV Shows,2025-07-04,West,25-34,Smart TV,16.0,41,0.39,False,Netflix
+24855,990,s8383,The Land of the Enlightened,Movie,Documentaries,2025-07-13,Central,25-34,Mobile,59.0,92,0.64,True,Netflix
+12526,4050,s180,The Nutty Professor,Movie,Comedies,2025-04-05,North,25-34,Tablet,101.0,158,0.64,True,Netflix
+49727,111,s3332,Christmas in the Heartland,Movie,Dramas,2025-01-01,North,25-34,Tablet,97.0,98,0.99,False,Netflix
+45636,2769,s8787,You Can Tutu,Movie,Children & Family Movies,2025-01-26,North,25-34,Smart TV,26.0,68,0.38,True,Netflix
+37011,4911,s884,"Love, Death & Robots",TV Show,TV Action & Adventure,2025-10-03,South,25-34,Laptop,15.0,40,0.38,False,Netflix
+145,1249,s8152,Tarzan,Movie,Children & Family Movies,2025-03-15,West,25-34,Mobile,13.0,54,0.24,True,Netflix
+21111,2106,s5349,Close Your Eyes Before It’s Dark,TV Show,Crime TV Shows,2025-12-14,West,25-34,Laptop,10.0,15,0.67,True,Netflix
+40243,543,s8641,Tunisian Victory,Movie,Classic Movies,2025-01-13,North,25-34,Laptop,54.0,65,0.83,False,Netflix
+32075,3554,s7249,Kygo: Live at the Hollywood Bowl,Movie,Music & Musicals,2025-03-18,Central,25-34,Mobile,43.0,141,0.3,False,Netflix
+39788,2072,s6740,Fandry,Movie,Dramas,2025-04-04,South,25-34,Smart TV,42.0,71,0.59,False,Netflix
+4809,3989,s4026,Jimmy Carr: The Best of Ultimate Gold Greatest Hits,Movie,Stand-Up Comedy,2025-07-28,South,25-34,Laptop,59.0,76,0.78,False,Netflix
+36456,3601,s24,Go! Go! Cory Carson: Chrissy Takes the Wheel,Movie,Children & Family Movies,2025-05-14,Central,25-34,Mobile,61.0,68,0.9,False,Netflix
+41692,4774,s5143,Monster Island,Movie,Children & Family Movies,2025-04-30,East,25-34,Mobile,84.0,112,0.75,False,Netflix
+24648,1893,s8650,Two Lovers and a Bear,Movie,Dramas,2025-08-29,North,25-34,Smart TV,78.0,80,0.98,False,Netflix
+29289,3392,s2648,My Stupid Boss 2,Movie,Comedies,2025-01-15,Central,25-34,Tablet,46.0,78,0.59,False,Netflix
+41332,283,s5290,A House of Blocks,TV Show,International TV Shows,2025-03-26,East,25-34,Tablet,34.0,56,0.61,False,Netflix
+47163,2267,s3231,The Crime,TV Show,Crime TV Shows,2025-05-20,East,25-34,Tablet,18.0,56,0.32,False,Netflix
+43071,1609,s315,Heavy,Movie,Dramas,2025-03-05,North,25-34,Mobile,23.0,47,0.49,False,Netflix
+7056,1189,s6339,Blue Is the Warmest Color,Movie,Dramas,2025-02-09,Central,25-34,Mobile,42.0,94,0.45,True,Netflix
+43275,1616,s672,Mobile Suit Gundam III: Encounters in Space,Movie,Action & Adventure,2025-12-05,North,25-34,Smart TV,35.0,71,0.49,False,Netflix
+9255,3439,s2784,Freud,TV Show,Crime TV Shows,2025-03-14,South,25-34,Mobile,29.0,53,0.55,False,Netflix
+16762,46,s5181,Project Mc²,TV Show,Kids' TV,2025-07-07,Central,25-34,Mobile,24.0,27,0.89,False,Netflix
+31302,2572,s293,Quartet,Movie,Comedies,2025-11-26,East,25-34,Smart TV,61.0,140,0.44,False,Netflix
+32332,619,s4992,A.I.C.O.,TV Show,Anime Series,2025-03-31,North,25-34,Tablet,7.0,17,0.41,False,Netflix
+28679,2924,s2361,One-Way to Tomorrow,Movie,Dramas,2025-07-25,East,25-34,Smart TV,44.0,83,0.53,False,Netflix
+39680,4828,s969,Sexify,TV Show,International TV Shows,2025-07-14,North,25-34,Smart TV,39.0,54,0.72,False,Netflix
+19382,2370,s5953,Victim of Beauty,Movie,Dramas,2025-08-07,East,25-34,Mobile,72.0,140,0.51,False,Netflix
+25428,388,s5450,Catfight,Movie,Comedies,2025-09-03,South,25-34,Smart TV,32.0,56,0.57,False,Netflix
+44690,2325,s4243,Taylor Swift reputation Stadium Tour,Movie,Music & Musicals,2025-03-23,East,25-34,Mobile,123.0,143,0.86,True,Netflix
+33562,1304,s2549,Trial By Media,TV Show,Crime TV Shows,2025-03-11,East,25-34,Tablet,21.0,26,0.81,False,Netflix
+43612,2651,s5404,The Oath,TV Show,International TV Shows,2025-01-05,East,25-34,Smart TV,32.0,85,0.38,True,Netflix
+6163,3076,s2133,Project Power,Movie,Action & Adventure,2025-04-19,Central,25-34,Laptop,38.0,154,0.25,True,Netflix
+49931,2046,s2149,The Governor,TV Show,International TV Shows,2025-12-25,Central,25-34,Laptop,32.0,56,0.57,False,Netflix
+47820,3295,s1988,Residue,Movie,Dramas,2025-11-24,North,25-34,Tablet,108.0,149,0.72,False,Netflix
+14588,849,s1750,Christmas Break-In,Movie,Children & Family Movies,2025-08-12,West,25-34,Mobile,126.0,175,0.72,False,Netflix
+24401,1597,s1649,Ghosts of War,Movie,Horror Movies,2025-02-23,Central,25-34,Tablet,85.0,121,0.7,True,Netflix
+42286,1178,s849,Master of None,TV Show,TV Comedies,2025-12-31,West,25-34,Smart TV,27.0,27,1.0,False,Netflix
+14899,789,s4002,Green Door,TV Show,International TV Shows,2025-06-17,North,25-34,Mobile,6.0,18,0.33,False,Netflix
+1702,3676,s6826,Gangs of Hassepur,TV Show,International TV Shows,2025-03-11,Central,25-34,Tablet,29.0,69,0.42,False,Netflix
+43665,174,s6708,Ethirmarai,Movie,International Movies,2025-06-01,East,25-34,Laptop,18.0,69,0.26,True,Netflix
+2074,34,s1564,Funny Boy,Movie,Dramas,2025-11-11,East,25-34,Mobile,93.0,100,0.93,False,Netflix
+13960,3215,s7643,Officer Downe,Movie,Action & Adventure,2025-08-09,Central,25-34,Laptop,33.0,49,0.67,True,Netflix
+20230,2292,s2109,Goedam,TV Show,International TV Shows,2025-01-23,East,25-34,Smart TV,12.0,24,0.5,False,Netflix
+45123,3516,s1788,Metallica Through The Never,Movie,Music & Musicals,2025-05-12,South,25-34,Laptop,90.0,140,0.64,False,Netflix
+23197,2111,s3242,Nailed It! Holiday!,TV Show,Reality TV,2025-02-15,Central,25-34,Laptop,19.0,43,0.44,True,Netflix
+43792,581,s2038,Record of Youth,TV Show,International TV Shows,2025-05-19,East,25-34,Smart TV,13.0,42,0.31,False,Netflix
+2317,3622,s4785,White Fang,Movie,Children & Family Movies,2025-11-13,East,25-34,Smart TV,105.0,118,0.89,False,Netflix
+25148,1929,s6329,Black Snow,Movie,Dramas,2025-04-26,Central,25-34,Smart TV,27.0,61,0.44,True,Netflix
+22017,3630,s8417,The Matrix Revolutions,Movie,Action & Adventure,2025-12-03,West,25-34,Smart TV,61.0,75,0.81,False,Netflix
+49827,251,s3743,Somewhere Only We Know,TV Show,International TV Shows,2025-10-19,North,25-34,Mobile,24.0,38,0.63,True,Netflix
+6614,96,s6521,Comedy High School,TV Show,International TV Shows,2025-10-24,North,25-34,Mobile,21.0,51,0.41,False,Netflix
+30735,4157,s834,Black Space,TV Show,Crime TV Shows,2025-01-09,West,25-34,Laptop,35.0,53,0.66,False,Netflix
+48795,3051,s2778,Unorthodox,TV Show,International TV Shows,2025-03-20,West,25-34,Tablet,53.0,60,0.88,False,Netflix
+12470,628,s2692,Brews Brothers,TV Show,TV Comedies,2025-01-22,East,25-34,Smart TV,89.0,90,0.99,False,Netflix
+497,2806,s2993,Sons of the Caliphate,TV Show,International TV Shows,2025-02-25,Central,25-34,Laptop,33.0,39,0.85,False,Netflix
+30943,1239,s2448,Dear My Friends,TV Show,International TV Shows,2025-10-01,Central,25-34,Laptop,38.0,70,0.54,False,Netflix
+12633,2888,s5925,Chelsea Peretti: One of the Greats,Movie,Stand-Up Comedy,2025-02-13,Central,25-34,Tablet,17.0,33,0.52,False,Netflix
+16124,2535,s2703,Tiffany Haddish: She Ready! From the Hood To Hollywood!,Movie,Stand-Up Comedy,2025-08-20,Central,25-34,Smart TV,33.0,112,0.29,False,Netflix
+8349,4258,s783,Bliss,Movie,Dramas,2025-12-24,South,25-34,Laptop,40.0,56,0.71,False,Netflix
+39382,3962,s7776,Power Rangers Samurai: Clash of the Red Rangers,Movie,Children & Family Movies,2025-01-01,East,25-34,Mobile,35.0,76,0.46,False,Netflix
+42345,4285,s5100,The Frozen Dead,TV Show,Crime TV Shows,2025-11-09,North,25-34,Smart TV,28.0,44,0.64,True,Netflix
+48336,1445,s7393,Man vs Wild with Sunny Leone,TV Show,International TV Shows,2025-10-10,East,25-34,Smart TV,39.0,55,0.71,False,Netflix
+42110,4881,s3390,Free Fire,Movie,Action & Adventure,2025-07-21,North,25-34,Smart TV,30.0,97,0.31,False,Netflix
+36881,1090,s4514,Feminists: What Were They Thinking?,Movie,Documentaries,2025-01-20,West,25-34,Tablet,39.0,45,0.87,False,Netflix
+10258,3356,s8032,Skin Wars: Fresh Paint,TV Show,Reality TV,2025-06-13,South,25-34,Mobile,39.0,63,0.62,False,Netflix
+25980,302,s4931,The Magic School Bus Rides Again,TV Show,Kids' TV,2025-08-14,East,25-34,Tablet,14.0,46,0.3,False,Netflix
+6811,711,s4047,Everyday I Love You,Movie,Dramas,2025-06-06,Central,25-34,Mobile,39.0,89,0.44,False,Netflix
+43106,1148,s2607,Extracurricular,TV Show,Crime TV Shows,2025-12-12,Central,25-34,Mobile,52.0,83,0.63,False,Netflix
+28140,1482,s1385,Busted!,TV Show,Crime TV Shows,2025-05-11,West,25-34,Tablet,49.0,49,1.0,True,Netflix
+39661,2220,s3897,Brené Brown: The Call to Courage,Movie,Documentaries,2025-05-21,North,25-34,Laptop,43.0,96,0.45,False,Netflix
+38814,4196,s6550,Dad's Army,TV Show,British TV Shows,2025-02-11,Unknown,25-34,Smart TV,32.0,58,0.55,False,Netflix
+33939,1808,s1715,Prom Night,Movie,Horror Movies,2025-11-24,South,25-34,Smart TV,68.0,99,0.69,False,Netflix
+13526,1346,s3184,The Last O.G.,TV Show,TV Comedies,2025-02-10,Central,25-34,Laptop,32.0,40,0.8,False,Netflix
+44203,666,s2145,GAME ON: A Comedy Crossover Event,TV Show,Kids' TV,2025-01-01,West,25-34,Laptop,38.0,58,0.66,False,Netflix
+49489,1985,s6068,A.D. Kingdom and Empire,TV Show,TV Dramas,2025-09-28,Unknown,25-34,Mobile,32.0,37,0.86,True,Netflix
+25530,1114,s8132,Surat Dari Praha,Movie,Dramas,2025-02-12,East,25-34,Laptop,14.0,41,0.34,False,Netflix
+8682,4652,s5230,Bomb Scared,Movie,Comedies,2025-10-07,East,25-34,Mobile,79.0,108,0.73,False,Netflix
+45588,209,s660,Bangkok Love Stories: Innocence,TV Show,International TV Shows,2025-02-25,South,25-34,Smart TV,74.0,77,0.96,False,Netflix
+21779,4044,s4372,Kulipari: Dream Walker,TV Show,Kids' TV,2025-03-17,North,25-34,Tablet,28.0,77,0.36,False,Netflix
+21628,4890,s1192,The Fluffy Movie,Movie,Stand-Up Comedy,2025-11-04,North,25-34,Tablet,71.0,82,0.87,False,Netflix
+557,3,s1227,The Houseboat,TV Show,Docuseries,2025-12-09,South,25-34,Mobile,46.0,47,0.98,False,Netflix
+23677,3749,s1271,Sin senos sí hay paraíso,TV Show,International TV Shows,2025-05-08,North,25-34,Tablet,44.0,85,0.52,False,Netflix
+29817,2370,s3986,The Dirt,Movie,Comedies,2025-01-22,East,25-34,Laptop,17.0,40,0.42,False,Netflix
+4358,1924,s6714,Everybody Knows,Movie,Dramas,2025-11-09,South,25-34,Smart TV,137.0,138,0.99,True,Netflix
+7604,954,s7027,Hunt to Kill,Movie,Action & Adventure,2025-09-24,North,25-34,Tablet,8.0,30,0.27,False,Netflix
+6145,1609,s5754,Vampire Knight,TV Show,Anime Series,2025-05-22,North,25-34,Smart TV,22.0,24,0.92,False,Netflix
+11968,759,s2645,"Yours Sincerely, Kanan Gill",Movie,Stand-Up Comedy,2025-02-23,East,25-34,Mobile,45.0,179,0.25,True,Netflix
+35767,605,s2394,Da 5 Bloods,Movie,Action & Adventure,2025-07-05,West,25-34,Laptop,44.0,70,0.63,True,Netflix
+13569,4941,s8283,The Drunk and on Drugs Happy Funtime Hour,TV Show,International TV Shows,2025-04-06,North,25-34,Laptop,5.0,20,0.25,True,Netflix
+9936,1559,s4634,Mobile Suit Gundam UC,TV Show,Anime Series,2025-03-01,South,25-34,Smart TV,62.0,69,0.9,True,Netflix
+22752,4119,s8145,Taal,Movie,Dramas,2025-01-07,South,25-34,Mobile,127.0,151,0.84,False,Netflix
+10111,4321,s7740,Phullu,Movie,Dramas,2025-11-24,West,25-34,Laptop,44.0,100,0.44,False,Netflix
+42741,2999,s2107,Rust Valley Restorers,TV Show,International TV Shows,2025-04-29,South,25-34,Mobile,64.0,75,0.85,False,Netflix
+140,1062,s1596,MANK,Movie,Dramas,2025-09-15,East,25-34,Smart TV,80.0,114,0.7,False,Netflix
+34641,4636,s8191,The Angry Birds Movie 2,Movie,Children & Family Movies,2025-06-14,East,25-34,Mobile,115.0,128,0.9,True,Netflix
+34509,1465,s6412,Camp X,TV Show,Docuseries,2025-11-30,Central,25-34,Mobile,5.0,16,0.31,True,Netflix
+19599,727,s3011,Ares,TV Show,International TV Shows,2025-10-30,East,25-34,Tablet,16.0,57,0.28,False,Netflix
+15527,3076,s184,In the Line of Fire,Movie,Action & Adventure,2025-07-27,Central,25-34,Mobile,28.0,35,0.8,True,Netflix
+455,2491,s4782,Luciano Mellera: Infantiloide,Movie,Stand-Up Comedy,2025-12-12,North,25-34,Smart TV,84.0,110,0.76,False,Netflix
+19283,1119,s3247,The Dragon Prince,TV Show,Kids' TV,2025-11-24,Central,25-34,Mobile,31.0,53,0.58,False,Netflix
+46963,301,s3399,Eli,Movie,Horror Movies,2025-02-08,West,25-34,Tablet,139.0,173,0.8,True,Netflix
+37528,1420,s1226,Marriage or Mortgage,TV Show,Reality TV,2025-11-21,West,25-34,Laptop,75.0,82,0.91,False,Netflix
+12960,1473,s2628,"Coronavirus, Explained",TV Show,Docuseries,2025-02-28,South,25-34,Laptop,29.0,87,0.33,False,Netflix
+13315,621,s8425,The Ministry of Time,TV Show,International TV Shows,2025-03-28,Central,25-34,Laptop,29.0,43,0.67,False,Netflix
+10684,2344,s7078,Inglourious Basterds,Movie,Action & Adventure,2025-07-29,East,25-34,Mobile,27.0,66,0.41,False,Netflix
+43604,1751,s67,Raja Rasoi Aur Anya Kahaniyan,TV Show,Docuseries,2025-02-07,East,25-34,Tablet,41.0,71,0.58,False,Netflix
+8363,4848,s6589,Deewangee,Movie,International Movies,2025-01-14,North,25-34,Tablet,37.0,39,0.95,False,Netflix
+24708,1482,s4684,Maria Bamford: The Special Special Special,Movie,Stand-Up Comedy,2025-11-25,West,25-34,Laptop,98.0,108,0.91,False,Netflix
+14243,3656,s7276,LeapFrog: Letter Factory,Movie,Children & Family Movies,2025-05-14,West,25-34,Mobile,79.0,133,0.59,False,Netflix
+25653,2748,s1707,The Minions of Midas,TV Show,Crime TV Shows,2025-12-02,South,25-34,Tablet,43.0,68,0.63,False,Netflix
+28439,2315,s1017,Delhi Belly,Movie,Action & Adventure,2025-11-19,West,25-34,Smart TV,92.0,117,0.79,False,Netflix
+15417,4560,s1336,The Sinner,TV Show,Crime TV Shows,2025-01-26,North,25-34,Laptop,48.0,65,0.74,True,Netflix
+123,1095,s1805,The Queen's Gambit,TV Show,TV Dramas,2025-07-04,Central,25-34,Smart TV,16.0,22,0.73,False,Netflix
+3932,1265,s5839,Justin Time GO!,TV Show,Kids' TV,2025-04-08,East,25-34,Tablet,21.0,82,0.26,False,Netflix
+30653,3762,s3526,Unbelievable,TV Show,Crime TV Shows,2025-09-08,Central,25-34,Tablet,21.0,80,0.26,False,Netflix
+120,3392,s5464,Smoke & Mirrors,Movie,Dramas,2025-05-06,Central,25-34,Tablet,57.0,65,0.88,False,Netflix
+35325,3650,s2573,Roped,Movie,Children & Family Movies,2025-03-23,Central,25-34,Mobile,75.0,110,0.68,True,Netflix
+19348,1998,s6802,French Dirty,Movie,Dramas,2025-11-06,Central,25-34,Mobile,39.0,154,0.25,False,Netflix
+2422,3603,s6909,Hadi İnşallah,Movie,Comedies,2025-01-25,South,25-34,Mobile,43.0,52,0.83,True,Netflix
+35598,2233,s322,Two Fathers,TV Show,International TV Shows,2025-10-17,South,25-34,Tablet,33.0,67,0.49,False,Netflix
+492,3627,s3192,Dead Kids,Movie,Dramas,2025-01-01,Central,25-34,Laptop,161.0,180,0.89,False,Netflix
+28508,3031,s6492,Clarence Clemons: Who Do I Think I Am?,Movie,Documentaries,2025-09-19,Unknown,25-34,Mobile,74.0,84,0.88,False,Netflix
+45913,4749,s4130,Safe,TV Show,British TV Shows,2025-10-22,West,25-34,Laptop,15.0,18,0.83,False,Netflix
+36127,793,s2828,The Circle Brazil,TV Show,International TV Shows,2025-08-05,East,25-34,Smart TV,15.0,23,0.65,False,Netflix
+7417,4676,s6393,Burning,Movie,Dramas,2025-05-24,East,25-34,Smart TV,44.0,87,0.51,True,Netflix
+42794,1737,s7038,I Am Jane Doe,Movie,Documentaries,2025-04-08,Central,25-34,Mobile,99.0,108,0.92,False,Netflix
+26917,2159,s19,Intrusion,Movie,Thrillers,2025-07-01,East,25-34,Smart TV,94.0,94,1.0,False,Netflix
+2957,313,s278,AlRawabi School for Girls,TV Show,International TV Shows,2025-04-22,North,25-34,Smart TV,18.0,29,0.62,False,Netflix
+45333,4403,s2081,Thomas and Friends,TV Show,British TV Shows,2025-09-13,Central,25-34,Smart TV,26.0,72,0.36,True,Netflix
+13470,1062,s6663,Easy A,Movie,Comedies,2025-07-26,East,25-34,Mobile,110.0,154,0.71,True,Netflix
+49813,1335,s282,Brother Jekwu,Movie,Comedies,2025-09-16,East,25-34,Tablet,37.0,46,0.8,False,Netflix
+39675,3502,s2624,We'll Be Right Back After The Break,Movie,Action & Adventure,2025-11-26,West,25-34,Laptop,29.0,42,0.69,False,Netflix
+24874,4770,s1902,You've Got This,Movie,Comedies,2025-09-11,Central,25-34,Laptop,43.0,103,0.42,False,Netflix
+36697,3379,s1449,Cobra Kai,TV Show,TV Action & Adventure,2025-04-23,Central,25-34,Mobile,38.0,38,1.0,False,Netflix
+5353,2639,s2630,Bheeshma,Movie,Action & Adventure,2025-09-25,North,25-34,Smart TV,135.0,159,0.85,False,Netflix
+3578,4725,s1385,Busted!,TV Show,Crime TV Shows,2025-12-18,West,25-34,Tablet,18.0,27,0.67,False,Netflix
+24811,4666,s8040,Sliver,Movie,Thrillers,2025-12-14,North,25-34,Smart TV,51.0,106,0.48,True,Netflix
+44302,711,s3592,Whindersson Nunes: Adult,Movie,Stand-Up Comedy,2025-03-21,Central,25-34,Laptop,26.0,37,0.7,False,Netflix
+49386,8,s8673,Veerey Ki Wedding,Movie,Comedies,2025-11-22,South,25-34,Smart TV,67.0,70,0.96,True,Netflix
+6989,3197,s1126,Murder Maps,TV Show,British TV Shows,2025-08-27,Central,25-34,Laptop,47.0,79,0.59,False,Netflix
+22642,3945,s155,Kuroko's Basketball,TV Show,Anime Series,2025-08-26,West,25-34,Tablet,5.0,17,0.29,False,Netflix
+14679,2814,s6431,Castle of Stars,TV Show,International TV Shows,2025-04-16,North,25-34,Mobile,45.0,70,0.64,False,Netflix
+1984,456,s4597,Peace Haven,Movie,Comedies,2025-10-25,West,25-34,Tablet,94.0,149,0.63,True,Netflix
+14494,4628,s2264,PNL - Dans la légende tour,Movie,International Movies,2025-12-16,South,25-34,Smart TV,41.0,76,0.54,False,Netflix
+45044,3387,s7026,Hungerford,Movie,Horror Movies,2025-10-13,East,25-34,Laptop,10.0,36,0.28,False,Netflix
+37883,2450,s6726,Eyyvah Eyyvah,Movie,Comedies,2025-07-07,Central,25-34,Smart TV,169.0,177,0.95,False,Netflix
+6644,2835,s5168,Mudbound,Movie,Dramas,2025-05-27,Central,25-34,Smart TV,129.0,145,0.89,False,Netflix
+15556,636,s6602,Devlok with Devdutt Pattanaik,TV Show,International TV Shows,2025-06-15,Central,25-34,Smart TV,26.0,47,0.55,True,Netflix
+41709,1849,s3869,Laatu,Movie,Comedies,2025-01-14,East,25-34,Tablet,11.0,39,0.28,False,Netflix
+4279,952,s4280,Fate/stay night: Unlimited Blade Works,TV Show,Anime Series,2025-05-23,Central,25-34,Tablet,12.0,26,0.46,False,Netflix
+37731,483,s7849,Refugee,Movie,Documentaries,2025-07-31,South,25-34,Smart TV,60.0,124,0.48,False,Netflix
+25217,3875,s7175,Kay Dyache Bola,Movie,Comedies,2025-06-29,Central,25-34,Smart TV,36.0,38,0.95,True,Netflix
+21411,17,s3563,HERO MASK,TV Show,Anime Series,2025-10-07,South,25-34,Tablet,24.0,51,0.47,False,Netflix
+20655,613,s2748,Ungli,Movie,Comedies,2025-03-29,West,25-34,Tablet,87.0,154,0.56,True,Netflix
+22945,4350,s8234,The Bygone,Movie,Independent Movies,2025-05-05,East,25-34,Smart TV,78.0,96,0.81,False,Netflix
+18449,4986,s7149,Julius Jr.,TV Show,Kids' TV,2025-08-11,South,25-34,Laptop,78.0,82,0.95,False,Netflix
+35632,2600,s113,Worth,Movie,Dramas,2025-01-20,Central,25-34,Smart TV,51.0,146,0.35,False,Netflix
+22981,1014,s3756,Jinn,TV Show,International TV Shows,2025-10-04,Unknown,25-34,Tablet,34.0,42,0.81,True,Netflix
+8425,1511,s4955,Om Shanti Om,Movie,Comedies,2025-10-28,Central,25-34,Mobile,8.0,33,0.24,False,Netflix
+45067,3466,s2622,Organize Isler,Movie,Action & Adventure,2025-01-22,North,25-34,Smart TV,58.0,84,0.69,False,Netflix
+16262,3353,s5256,Our Souls at Night,Movie,Dramas,2025-11-20,West,25-34,Smart TV,29.0,97,0.3,False,Netflix
+40430,2220,s6809,From Paris with Love,Movie,Action & Adventure,2025-04-21,North,25-34,Laptop,58.0,158,0.37,False,Netflix
+10865,3549,s1802,Over the Moon,Movie,Children & Family Movies,2025-02-26,Unknown,25-34,Mobile,53.0,80,0.66,False,Netflix
+1203,2169,s8423,The Mind of a Chef,TV Show,Docuseries,2025-03-07,North,25-34,Smart TV,18.0,37,0.49,False,Netflix
+6707,3355,s7826,Rajnigandha,Movie,Comedies,2025-04-17,West,25-34,Tablet,16.0,45,0.36,False,Netflix
+27835,4174,s6698,Enemigo íntimo,TV Show,Crime TV Shows,2025-12-14,East,25-34,Tablet,6.0,23,0.26,True,Netflix
+8127,209,s6940,Haunting on Fraternity Row,Movie,Horror Movies,2025-07-27,South,25-34,Smart TV,136.0,167,0.81,True,Netflix
+21512,4891,s3531,Article 15,Movie,Dramas,2025-11-21,Central,25-34,Mobile,106.0,148,0.72,False,Netflix
+40851,2671,s444,La ley de Herodes,Movie,Comedies,2025-09-26,South,25-34,Laptop,58.0,112,0.52,False,Netflix
+44152,138,s6921,Happy Hunting,Movie,Horror Movies,2025-04-22,North,25-34,Laptop,78.0,98,0.8,False,Netflix
+47962,2737,s564,Austin Powers: The Spy Who Shagged Me,Movie,Action & Adventure,2025-09-01,North,25-34,Tablet,23.0,92,0.25,False,Netflix
+45665,1559,s6344,Blue Streak,Movie,Action & Adventure,2025-03-17,South,25-34,Laptop,60.0,74,0.81,False,Netflix
+34192,1842,s445,Naomi Osaka,TV Show,Docuseries,2025-09-28,North,25-34,Mobile,29.0,41,0.71,True,Netflix
+19933,4987,s5355,Life Plan A and B,TV Show,International TV Shows,2025-02-07,West,25-34,Mobile,26.0,71,0.37,False,Netflix
+14945,3624,s4814,Hotel Transylvania,TV Show,Kids' TV,2025-12-20,East,25-34,Smart TV,30.0,70,0.43,True,Netflix
+32609,4102,s2212,Romance Doll,Movie,Dramas,2025-11-27,East,25-34,Smart TV,93.0,113,0.82,False,Netflix
+49325,1307,s2455,The Disaster Artist,Movie,Comedies,2025-12-04,Central,25-34,Laptop,29.0,30,0.97,False,Netflix
+17081,2895,s4876,Anon,Movie,Dramas,2025-02-06,South,25-34,Laptop,52.0,157,0.33,False,Netflix
+31278,4196,s7381,Mahabharat,Movie,Action & Adventure,2025-08-31,North,25-34,Tablet,147.0,152,0.97,True,Netflix
+32402,2517,s830,Dog Gone Trouble,Movie,Children & Family Movies,2025-06-15,North,25-34,Mobile,40.0,46,0.87,True,Netflix
+46058,1651,s8755,Wolves,Movie,Dramas,2025-08-13,East,25-34,Mobile,113.0,117,0.97,False,Netflix
+38935,4564,s442,Fear Street Part 3: 1666,Movie,Horror Movies,2025-04-22,North,25-34,Laptop,86.0,87,0.99,False,Netflix
+384,2087,s3320,Hey Arnold! The Jungle Movie,Movie,Children & Family Movies,2025-03-20,South,25-34,Smart TV,49.0,49,1.0,False,Netflix
+43179,2267,s8612,Traffic Signal,Movie,Dramas,2025-07-11,East,25-34,Tablet,18.0,47,0.38,False,Netflix
+47726,4057,s3532,Care of Kancharapalem,Movie,Comedies,2025-12-20,East,25-34,Laptop,79.0,92,0.86,True,Netflix
+21678,1711,s6613,Dinner for Schmucks,Movie,Comedies,2025-04-16,North,25-34,Smart TV,28.0,38,0.74,False,Netflix
+30868,1458,s6963,Hero,Movie,Action & Adventure,2025-02-03,East,25-34,Laptop,118.0,135,0.87,False,Netflix
+33737,2709,s5613,Hitler - A Career,Movie,Documentaries,2025-10-16,North,35-44,Tablet,48.0,88,0.55,False,Netflix
+35108,1560,s6054,A Princess for Christmas,Movie,Children & Family Movies,2025-02-22,South,35-44,Mobile,65.0,147,0.44,True,Netflix
+40580,3990,s2613,Beynelmilel,Movie,Comedies,2025-07-11,West,35-44,Smart TV,58.0,157,0.37,False,Netflix
+15642,3086,s2591,Reckoning,TV Show,Crime TV Shows,2025-02-28,North,35-44,Tablet,66.0,82,0.8,False,Netflix
+39244,1576,s2769,The Decline,Movie,Action & Adventure,2025-12-30,East,35-44,Tablet,21.0,34,0.62,False,Netflix
+27990,1978,s1559,Giving Voice,Movie,Documentaries,2025-04-05,South,35-44,Laptop,79.0,180,0.44,True,Netflix
+164,117,s2466,Intuition,Movie,Dramas,2025-09-13,North,35-44,Tablet,54.0,147,0.37,True,Netflix
+16561,3552,s3174,Teasing Master Takagi-san,TV Show,Anime Series,2025-04-29,South,35-44,Tablet,22.0,69,0.32,False,Netflix
+10004,1587,s73,Jack Whitehall: Travels with My Father,TV Show,British TV Shows,2025-11-03,South,35-44,Tablet,79.0,79,1.0,False,Netflix
+24467,958,s7562,National Bird,Movie,Documentaries,2025-04-28,East,35-44,Tablet,58.0,58,1.0,False,Netflix
+44407,931,s1319,To All The Boys: Always And Forever,Movie,Comedies,2025-11-30,Central,35-44,Smart TV,34.0,47,0.72,True,Netflix
+15272,233,s2470,Ne Zha,Movie,Action & Adventure,2025-05-10,Central,35-44,Tablet,69.0,112,0.62,True,Netflix
+43384,1791,s3316,A Fairly Odd Summer,Movie,Children & Family Movies,2025-08-17,West,35-44,Tablet,43.0,131,0.33,True,Netflix
+12653,458,s8067,Speed Is My Need,Movie,Documentaries,2025-04-12,South,35-44,Tablet,54.0,86,0.63,True,Netflix
+12702,2298,s8611,Tracers,Movie,Action & Adventure,2025-04-25,West,35-44,Laptop,21.0,85,0.25,False,Netflix
+42344,992,s4557,25 Kille,Movie,Action & Adventure,2025-10-14,Central,35-44,Mobile,78.0,91,0.86,False,Netflix
+9327,2041,s1292,Love,Movie,Dramas,2025-12-31,West,35-44,Laptop,18.0,44,0.41,False,Netflix
+46230,958,s3568,American Factory,Movie,Documentaries,2025-07-29,Unknown,35-44,Tablet,110.0,156,0.71,False,Netflix
+15996,35,s5846,72 Dangerous Places to Live,TV Show,Docuseries,2025-02-25,South,35-44,Laptop,25.0,46,0.54,False,Netflix
+20522,941,s4906,The Price of Success,Movie,Dramas,2025-10-24,West,35-44,Smart TV,36.0,52,0.69,False,Netflix
+34213,794,s1853,Power Rangers Beast Morphers,TV Show,Kids' TV,2025-10-12,East,35-44,Smart TV,23.0,40,0.57,True,Netflix
+9028,2172,s5867,Cooked,TV Show,Docuseries,2025-03-28,North,35-44,Tablet,50.0,79,0.63,False,Netflix
+45842,616,s3402,Little Baby Bum: Nursery Rhyme Friends,TV Show,British TV Shows,2025-10-22,Central,35-44,Smart TV,28.0,34,0.82,False,Netflix
+15778,4205,s4198,Baazaar,Movie,Dramas,2025-11-08,Central,35-44,Tablet,58.0,60,0.97,True,Netflix
+34412,394,s4131,Tayee,TV Show,International TV Shows,2025-10-02,South,35-44,Laptop,10.0,23,0.43,False,Netflix
+26872,236,s3410,The Laundromat,Movie,Comedies,2025-04-15,West,35-44,Tablet,27.0,69,0.39,False,Netflix
+481,3097,s7951,Saving Zoë,Movie,Dramas,2025-09-26,North,35-44,Tablet,73.0,73,1.0,False,Netflix
+21190,3631,s3317,Bella and the Bulldogs,TV Show,Kids' TV,2025-06-21,West,35-44,Mobile,36.0,38,0.95,True,Netflix
+48931,2320,s442,Fear Street Part 3: 1666,Movie,Horror Movies,2025-04-03,North,35-44,Tablet,96.0,142,0.68,False,Netflix
+25285,2706,s7425,May We Chat,Movie,Dramas,2025-03-22,West,35-44,Mobile,101.0,167,0.6,True,Netflix
+14637,42,s7966,Searching for Sugar Man,Movie,Documentaries,2025-09-02,North,35-44,Laptop,47.0,63,0.75,False,Netflix
+10861,4062,s4329,Teefa in Trouble,Movie,Action & Adventure,2025-04-20,South,35-44,Tablet,67.0,98,0.68,True,Netflix
+31817,1563,s5733,Love Now,TV Show,International TV Shows,2025-03-29,West,35-44,Smart TV,76.0,82,0.93,True,Netflix
+38463,972,s3567,Saavat,Movie,Dramas,2025-02-22,West,35-44,Tablet,65.0,161,0.4,True,Netflix
+11188,713,s1397,Homefront,Movie,Action & Adventure,2025-07-26,West,35-44,Tablet,34.0,119,0.29,True,Netflix
+34414,4355,s282,Brother Jekwu,Movie,Comedies,2025-07-01,Central,35-44,Tablet,45.0,48,0.94,False,Netflix
+39951,2320,s7351,Love Shot,Movie,Dramas,2025-03-03,North,35-44,Laptop,46.0,117,0.39,False,Netflix
+25124,2125,s4634,Mobile Suit Gundam UC,TV Show,Anime Series,2025-06-22,South,35-44,Mobile,43.0,71,0.61,True,Netflix
+23455,22,s4522,Salt Fat Acid Heat,TV Show,Docuseries,2025-07-27,North,35-44,Mobile,27.0,33,0.82,True,Netflix
+1668,3890,s1914,I'm Leaving Now,Movie,Documentaries,2025-12-20,North,35-44,Tablet,35.0,91,0.38,True,Netflix
+41173,233,s7760,Powder,TV Show,Crime TV Shows,2025-07-26,Central,35-44,Tablet,17.0,21,0.81,True,Netflix
+34320,377,s4176,Close,Movie,Action & Adventure,2025-12-27,Central,35-44,Mobile,56.0,93,0.6,True,Netflix
+45917,3343,s4418,The Holiday Calendar,Movie,Dramas,2025-04-13,North,35-44,Smart TV,32.0,82,0.39,True,Netflix
+43495,1607,s5399,Liar's Dice,Movie,Dramas,2025-02-04,South,35-44,Laptop,62.0,76,0.82,False,Netflix
+38323,4100,s8414,The Mask of Zorro,Movie,Action & Adventure,2025-09-03,Central,35-44,Laptop,24.0,34,0.71,False,Netflix
+15949,2964,s8096,Stonehearst Asylum,Movie,Horror Movies,2025-12-30,West,35-44,Laptop,59.0,79,0.75,False,Netflix
+7538,1286,s2111,Scarecrow,Movie,Comedies,2025-10-29,Central,35-44,Smart TV,82.0,133,0.62,False,Netflix
+13879,4341,s8398,The Lizzie Borden Chronicles,TV Show,Crime TV Shows,2025-02-20,East,35-44,Tablet,17.0,61,0.28,False,Netflix
+13510,402,s4608,Theeya Velai Seyyanum Kumaru,Movie,Comedies,2025-08-20,West,35-44,Mobile,101.0,172,0.59,False,Netflix
+35977,4184,s8519,The Story of God with Morgan Freeman,TV Show,Docuseries,2025-10-19,East,35-44,Tablet,42.0,59,0.71,True,Netflix
+1923,535,s6936,Hart of Dixie,TV Show,TV Comedies,2025-03-31,North,35-44,Smart TV,16.0,39,0.41,False,Netflix
+38159,4325,s8779,Yes or No 2,Movie,International Movies,2025-05-03,West,35-44,Mobile,73.0,146,0.5,True,Netflix
+49428,361,s468,Private Network: Who Killed Manuel Buendía?,Movie,Documentaries,2025-02-07,North,35-44,Tablet,124.0,141,0.88,False,Netflix
+10173,1343,s2880,Gbomo Gbomo Express,Movie,Dramas,2025-01-01,Central,35-44,Laptop,91.0,175,0.52,False,Netflix
+21399,4953,s4143,Russian Doll,TV Show,TV Comedies,2025-11-08,Central,35-44,Laptop,21.0,24,0.88,True,Netflix
+41210,4730,s8735,Who the F**k Is That Guy?,Movie,Documentaries,2025-03-14,South,35-44,Mobile,88.0,98,0.9,False,Netflix
+19676,3312,s2888,Full Count,Movie,Children & Family Movies,2025-09-10,North,35-44,Mobile,29.0,57,0.51,False,Netflix
+39519,4194,s7547,My Sister's Keeper,Movie,Dramas,2025-03-03,Unknown,35-44,Mobile,90.0,113,0.8,False,Netflix
+15133,2741,s6026,7 Din Mohabbat In,Movie,Comedies,2025-10-29,West,35-44,Tablet,93.0,116,0.8,False,Netflix
+8017,185,s4784,The Skin of the Wolf,Movie,Dramas,2025-11-14,South,35-44,Tablet,126.0,158,0.8,False,Netflix
+46883,3774,s5437,My Little Baby,TV Show,Crime TV Shows,2025-03-11,South,35-44,Laptop,12.0,38,0.32,False,Netflix
+32004,1903,s856,Jurassic World Camp Cretaceous,TV Show,Kids' TV,2025-07-20,South,35-44,Smart TV,34.0,70,0.49,True,Netflix
+17073,4742,s8286,The Dukes of Hazzard: The Beginning,Movie,Action & Adventure,2025-09-11,Central,35-44,Smart TV,38.0,115,0.33,False,Netflix
+17423,3920,s3817,See You Yesterday,Movie,Dramas,2025-06-27,East,35-44,Smart TV,32.0,34,0.94,False,Netflix
+34932,4274,s388,Mimi,Movie,Comedies,2025-08-24,East,35-44,Smart TV,147.0,168,0.88,True,Netflix
+24250,2664,s6654,Dukhtar,Movie,Dramas,2025-01-22,East,35-44,Tablet,93.0,178,0.52,False,Netflix
+44492,3343,s770,From Stress to Happiness,Movie,Documentaries,2025-04-13,North,35-44,Tablet,118.0,156,0.76,True,Netflix
+25493,1169,s43,Jaws 2,Movie,Dramas,2025-10-10,South,35-44,Smart TV,148.0,174,0.85,False,Netflix
+44812,3071,s6125,Alpha and Omega 2: A Howl-iday Adventure,Movie,Children & Family Movies,2025-06-20,North,35-44,Smart TV,51.0,118,0.43,False,Netflix
+42405,1302,s3393,10 Days in Sun City,Movie,Comedies,2025-07-30,West,35-44,Laptop,49.0,140,0.35,False,Netflix
+43575,1567,s263,Untold: Deal With the Devil,Movie,Documentaries,2025-02-22,East,35-44,Tablet,18.0,39,0.46,True,Netflix
+42816,4072,s3434,The Hook Up Plan,TV Show,International TV Shows,2025-09-10,West,35-44,Tablet,12.0,15,0.8,False,Netflix
+46709,2934,s1449,Cobra Kai,TV Show,TV Action & Adventure,2025-01-16,North,35-44,Mobile,9.0,35,0.26,False,Netflix
+48640,4650,s8216,The Bomb,Movie,Documentaries,2025-03-19,South,35-44,Smart TV,15.0,41,0.37,False,Netflix
+40511,1096,s2213,Sing On! Spain,TV Show,International TV Shows,2025-04-17,West,35-44,Tablet,76.0,77,0.99,False,Netflix
+28145,2709,s1779,Kongsuni and Friends,TV Show,Kids' TV,2025-12-24,North,35-44,Tablet,26.0,40,0.65,False,Netflix
+11890,1622,s5684,White Rabbit Project,TV Show,Docuseries,2025-01-22,North,35-44,Tablet,19.0,74,0.26,False,Netflix
+48566,3066,s1242,Moxie,Movie,Comedies,2025-02-13,East,35-44,Tablet,71.0,145,0.49,False,Netflix
+23628,1797,s1367,Fatima,Movie,Dramas,2025-10-03,Central,35-44,Mobile,36.0,41,0.88,False,Netflix
+29161,2190,s5859,He Never Died,Movie,Comedies,2025-11-07,North,35-44,Mobile,60.0,113,0.53,False,Netflix
+37298,776,s7245,Kurt & Courtney,Movie,Documentaries,2025-03-12,East,35-44,Tablet,34.0,59,0.58,False,Netflix
+11076,451,s346,Open Season: Scared Silly,Movie,Children & Family Movies,2025-09-08,North,35-44,Mobile,42.0,159,0.26,False,Netflix
+3246,2100,s4026,Jimmy Carr: The Best of Ultimate Gold Greatest Hits,Movie,Stand-Up Comedy,2025-09-10,West,35-44,Laptop,39.0,51,0.76,False,Netflix
+22009,2618,s2108,The Sleepover,Movie,Action & Adventure,2025-11-13,South,35-44,Smart TV,9.0,30,0.3,False,Netflix
+17076,4141,s1030,Doctor Bello,Movie,Dramas,2025-02-03,East,35-44,Mobile,76.0,86,0.88,False,Netflix
+24856,1203,s5256,Our Souls at Night,Movie,Dramas,2025-11-06,North,35-44,Tablet,30.0,49,0.61,False,Netflix
+36379,3758,s8698,War on Everyone,Movie,Action & Adventure,2025-03-25,East,35-44,Smart TV,38.0,138,0.28,False,Netflix
+13943,4341,s6123,Alone in Berlin,Movie,Dramas,2025-04-26,East,35-44,Smart TV,26.0,70,0.37,True,Netflix
+21645,2552,s1225,Last Chance U: Basketball,TV Show,Docuseries,2025-06-27,South,35-44,Mobile,12.0,25,0.48,False,Netflix
+2668,3897,s4154,"Gabriel ""Fluffy"" Iglesias: One Show Fits All",Movie,Stand-Up Comedy,2025-10-19,East,35-44,Tablet,28.0,35,0.8,True,Netflix
+15385,1721,s5352,Handsome Devil,Movie,Comedies,2025-09-20,North,35-44,Mobile,58.0,153,0.38,True,Netflix
+7221,4101,s5307,Offline - Das leben ist kein bonuslevel,Movie,Action & Adventure,2025-07-29,West,35-44,Laptop,36.0,134,0.27,False,Netflix
+42460,1791,s1364,Zac and Mia,TV Show,Romantic TV Shows,2025-10-02,West,35-44,Tablet,35.0,83,0.42,False,Netflix
+3837,2621,s7505,Monty Don's French Gardens,TV Show,British TV Shows,2025-07-29,East,35-44,Smart TV,72.0,76,0.95,False,Netflix
+21913,2029,s8664,Unruly Friends,Movie,International Movies,2025-12-22,Central,35-44,Tablet,53.0,114,0.46,False,Netflix
+42736,2180,s7397,Mango Dreams,Movie,Dramas,2025-07-05,North,35-44,Smart TV,48.0,131,0.37,True,Netflix
+30172,3434,s126,Q-Force,TV Show,Crime TV Shows,2025-12-10,West,35-44,Tablet,33.0,66,0.5,False,Netflix
+25724,2797,s164,My Boss's Daughter,Movie,Comedies,2025-12-18,East,35-44,Laptop,68.0,144,0.47,False,Netflix
+44697,314,s8492,The Rolling Stones: Olé Olé Olé! A Trip Across Latin America,Movie,Documentaries,2025-12-27,West,35-44,Tablet,32.0,57,0.56,True,Netflix
+17242,2597,s6756,Final Destination 3,Movie,Horror Movies,2025-04-25,West,35-44,Mobile,72.0,103,0.7,False,Netflix
+16243,4296,s2421,Choked: Paisa Bolta Hai,Movie,Dramas,2025-08-20,Central,35-44,Smart TV,79.0,174,0.45,False,Netflix
+33063,3974,s5025,Marlon Wayans: Woke-ish,Movie,Stand-Up Comedy,2025-04-16,North,35-44,Laptop,113.0,162,0.7,False,Netflix
+2564,14,s8326,"The Goods: Live Hard, Sell Hard",Movie,Comedies,2025-07-22,North,35-44,Tablet,150.0,153,0.98,False,Netflix
+6574,1382,s6398,Cabin Fever,Movie,Horror Movies,2025-03-09,East,35-44,Mobile,31.0,50,0.62,True,Netflix
+42184,2781,s6774,Food: Delicious Science,TV Show,Docuseries,2025-05-21,Central,35-44,Laptop,15.0,50,0.3,False,Netflix
+13923,3362,s4709,Perdida,Movie,Dramas,2025-04-20,West,35-44,Smart TV,52.0,72,0.72,True,Netflix
+44103,4109,s7201,Kill Hitler! The Luck of the Devil,Movie,Documentaries,2025-11-14,South,35-44,Mobile,62.0,80,0.78,False,Netflix
+22832,2605,s5637,Casablancas: The Man Who Loved Women,Movie,Documentaries,2025-06-12,West,35-44,Tablet,59.0,82,0.72,False,Netflix
+6808,237,s8326,"The Goods: Live Hard, Sell Hard",Movie,Comedies,2025-03-31,West,35-44,Smart TV,133.0,162,0.82,False,Netflix
+16361,3604,s5677,Sand Storm,Movie,Dramas,2025-03-11,South,35-44,Laptop,77.0,108,0.71,False,Netflix
+27889,929,s6152,An American Tail,Movie,Children & Family Movies,2025-11-07,North,35-44,Smart TV,38.0,59,0.64,False,Netflix
+39928,1836,s3423,The Game Changers,Movie,Documentaries,2025-02-03,South,35-44,Smart TV,28.0,92,0.3,False,Netflix
+32059,3048,s2069,Felipe Esparza: Bad Decisions,TV Show,Stand-Up Comedy & Talk Shows,2025-02-15,West,35-44,Mobile,20.0,50,0.4,True,Netflix
+36349,1560,s2362,The Emigrant,Movie,Dramas,2025-07-03,South,35-44,Smart TV,50.0,58,0.86,False,Netflix
+32028,2849,s1264,No Escape,Movie,Action & Adventure,2025-11-02,East,35-44,Tablet,58.0,82,0.71,True,Netflix
+8406,834,s5352,Handsome Devil,Movie,Comedies,2025-08-30,Central,35-44,Smart TV,41.0,80,0.51,True,Netflix
+39228,3269,s5401,Professor,Movie,Comedies,2025-08-18,Central,35-44,Tablet,51.0,54,0.94,False,Netflix
+44280,1708,s1331,The World We Make,Movie,Dramas,2025-09-14,Central,35-44,Mobile,97.0,109,0.89,True,Netflix
+31353,4100,s5165,"Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",Movie,Documentaries,2025-04-23,Central,35-44,Smart TV,150.0,163,0.92,False,Netflix
+7310,2658,s3960,Mercy Black,Movie,Horror Movies,2025-10-18,West,35-44,Smart TV,92.0,137,0.67,True,Netflix
+25533,3546,s849,Master of None,TV Show,TV Comedies,2025-10-23,South,35-44,Tablet,63.0,73,0.86,False,Netflix
+19014,562,s80,Tughlaq Durbar (Telugu),Movie,Comedies,2025-08-23,North,35-44,Tablet,88.0,114,0.77,True,Netflix
+11403,1987,s849,Master of None,TV Show,TV Comedies,2025-10-31,East,35-44,Mobile,29.0,46,0.63,False,Netflix
+42697,47,s789,Domestic Disturbance,Movie,Thrillers,2025-03-28,South,35-44,Mobile,60.0,121,0.5,False,Netflix
+24530,4606,s6889,Gran Torino,Movie,Dramas,2025-01-31,Central,35-44,Mobile,17.0,45,0.38,False,Netflix
+21127,55,s6691,Emogenius,TV Show,Reality TV,2025-01-03,South,35-44,Mobile,57.0,64,0.89,False,Netflix
+36795,1285,s2134,Teenage Bounty Hunters,TV Show,Crime TV Shows,2025-06-15,East,35-44,Tablet,25.0,61,0.41,True,Netflix
+34082,4470,s5711,The Land of Cards,Movie,Dramas,2025-06-26,Central,35-44,Laptop,48.0,62,0.77,False,Netflix
+46439,4331,s604,The Karate Kid Part III,Movie,Children & Family Movies,2025-12-27,South,35-44,Mobile,124.0,150,0.83,True,Netflix
+30110,3351,s6651,Driven to Dance,Movie,Dramas,2025-05-24,North,35-44,Mobile,47.0,127,0.37,True,Netflix
+14292,2227,s1026,Bakugan: Geogan Rising,TV Show,Anime Series,2025-08-29,West,35-44,Laptop,24.0,38,0.63,False,Netflix
+38233,228,s8204,The Bare-Footed Kid,Movie,Action & Adventure,2025-04-09,North,35-44,Tablet,18.0,56,0.32,False,Netflix
+8150,4971,s5838,X: Past Is Present,Movie,Dramas,2025-07-01,Central,35-44,Smart TV,85.0,113,0.75,False,Netflix
+13479,4476,s6024,68 Kill,Movie,Comedies,2025-07-04,South,35-44,Laptop,64.0,157,0.41,False,Netflix
+47861,4275,s1115,3 Idiots,Movie,Comedies,2025-02-02,North,35-44,Tablet,42.0,151,0.28,True,Netflix
+45384,4976,s6179,Apache Warrior,Movie,Documentaries,2025-08-18,South,35-44,Mobile,54.0,130,0.42,False,Netflix
+23083,4539,s998,Life in Color with David Attenborough,TV Show,British TV Shows,2025-05-01,West,35-44,Tablet,21.0,39,0.54,False,Netflix
+5774,883,s8627,Tremors 6: A Cold Day in Hell,Movie,Action & Adventure,2025-06-09,North,35-44,Smart TV,44.0,130,0.34,False,Netflix
+3529,2037,s1826,The Kite,Movie,Dramas,2025-04-03,South,35-44,Smart TV,58.0,36,1.0,False,Netflix
+6466,2235,s8171,Teshan,Movie,Comedies,2025-02-22,South,35-44,Mobile,53.0,126,0.42,True,Netflix
+15786,916,s1172,Seaspiracy,Movie,Documentaries,2025-01-01,North,35-44,Laptop,44.0,62,0.71,False,Netflix
+38350,1134,s3056,Cells at Work!,TV Show,Anime Series,2025-07-23,East,35-44,Smart TV,14.0,30,0.47,False,Netflix
+27501,3340,s4723,Fitoor,Movie,Dramas,2025-06-07,East,35-44,Laptop,20.0,83,0.24,True,Netflix
+40403,574,s2314,Say I Do,TV Show,Reality TV,2025-03-30,South,35-44,Mobile,61.0,65,0.94,True,Netflix
+49250,3331,s5796,The White Helmets,Movie,Documentaries,2025-05-13,Central,35-44,Smart TV,167.0,175,0.95,False,Netflix
+47715,4742,s6812,Frozen Planet: On Thin Ice,Movie,Movies,2025-08-07,Central,35-44,Mobile,55.0,60,0.92,False,Netflix
+48213,2352,s6177,Anwar,Movie,Dramas,2025-06-24,South,35-44,Mobile,92.0,100,0.92,False,Netflix
+48115,2556,s4097,Studio 54,Movie,Documentaries,2025-03-27,South,35-44,Mobile,57.0,120,0.48,False,Netflix
+24704,2934,s1690,Loving,Movie,Dramas,2025-05-16,North,35-44,Mobile,97.0,136,0.71,False,Netflix
+16382,1527,s1384,Blown Away,TV Show,International TV Shows,2025-12-20,South,35-44,Laptop,41.0,89,0.46,True,Netflix
+443,2830,s7505,Monty Don's French Gardens,TV Show,British TV Shows,2025-10-19,Central,35-44,Laptop,44.0,46,0.96,True,Netflix
+612,4476,s3293,To Be of Service,Movie,Documentaries,2025-03-11,South,35-44,Tablet,66.0,102,0.65,False,Netflix
+8474,3348,s2976,Miss Americana,Movie,Documentaries,2025-11-25,South,35-44,Laptop,36.0,101,0.36,False,Netflix
+9412,1472,s8742,Wild Arabia,TV Show,British TV Shows,2025-12-25,North,35-44,Laptop,53.0,57,0.93,False,Netflix
+12346,384,s3112,Agent,TV Show,International TV Shows,2025-12-26,South,35-44,Mobile,77.0,90,0.86,False,Netflix
+47248,281,s3849,Cinta Teruna Kimchi,TV Show,International TV Shows,2025-06-16,West,35-44,Smart TV,47.0,54,0.87,False,Netflix
+11676,1918,s1519,Ma Rainey's Black Bottom: A Legacy Brought to Screen,Movie,Documentaries,2025-09-28,North,35-44,Mobile,36.0,59,0.61,True,Netflix
+39115,4607,s7955,Scandal in Sorrento,Movie,Classic Movies,2025-11-01,East,35-44,Smart TV,38.0,87,0.44,True,Netflix
+19916,1134,s5608,Katherine Ryan: In Trouble,Movie,Stand-Up Comedy,2025-01-17,East,35-44,Tablet,9.0,39,0.23,False,Netflix
+45191,3351,s7563,National Lampoon's Loaded Weapon 1,Movie,Action & Adventure,2025-08-18,North,35-44,Mobile,37.0,137,0.27,False,Netflix
+33152,36,s3193,Eastsiders,TV Show,TV Comedies,2025-10-22,North,35-44,Mobile,20.0,24,0.83,False,Netflix
+40460,3006,s6172,Ant-Man and the Wasp,Movie,Action & Adventure,2025-08-20,North,35-44,Mobile,36.0,123,0.29,False,Netflix
+18628,1024,s3101,Jarhead: Law of Return,Movie,Action & Adventure,2025-11-12,West,35-44,Tablet,64.0,101,0.63,False,Netflix
+37727,22,s4341,Haunted House,TV Show,Kids' TV,2025-07-12,North,35-44,Tablet,55.0,68,0.81,True,Netflix
+31724,937,s2651,Time to Hunt,Movie,International Movies,2025-10-07,West,35-44,Smart TV,53.0,96,0.55,False,Netflix
+49316,2788,s1484,A Love So Beautiful,TV Show,International TV Shows,2025-05-08,Central,35-44,Laptop,51.0,55,0.93,False,Netflix
+24853,713,s2097,Million Dollar Beach House,TV Show,Reality TV,2025-09-13,West,35-44,Smart TV,29.0,46,0.63,True,Netflix
+34193,2749,s7305,Like Arrows,Movie,Dramas,2025-01-01,West,35-44,Smart TV,58.0,55,1.0,False,Netflix
+36758,4130,s5880,The Ridiculous 6,Movie,Action & Adventure,2025-08-23,Central,35-44,Laptop,77.0,177,0.44,True,Netflix
+26267,3136,s5737,Pup Star,Movie,Children & Family Movies,2025-01-29,West,35-44,Smart TV,42.0,98,0.43,False,Netflix
+13152,3276,s7655,Once In A Lifetime Sessions with Moby,Movie,Documentaries,2025-10-31,Central,35-44,Smart TV,92.0,166,0.55,False,Netflix
+32457,812,s7690,P. King Duckling,TV Show,Kids' TV,2025-10-25,North,35-44,Laptop,17.0,28,0.61,True,Netflix
+36734,593,s2089,Unknown Origins,Movie,International Movies,2025-06-24,North,35-44,Smart TV,112.0,136,0.82,False,Netflix
+37603,3696,s4079,The Mistress,Movie,Dramas,2025-08-26,North,35-44,Tablet,19.0,61,0.31,False,Netflix
+12755,3725,s3434,The Hook Up Plan,TV Show,International TV Shows,2025-06-22,West,35-44,Mobile,29.0,63,0.46,True,Netflix
+15559,2866,s4315,Vir Das: Losing It,Movie,Stand-Up Comedy,2025-12-17,Central,35-44,Smart TV,15.0,62,0.24,False,Netflix
+39703,3651,s3029,The Ollie & Moon Show,TV Show,Kids' TV,2025-11-11,South,35-44,Smart TV,26.0,46,0.57,False,Netflix
+6087,4511,s2125,Rita,TV Show,International TV Shows,2025-09-04,South,35-44,Smart TV,6.0,26,0.23,False,Netflix
+421,441,s1482,The Rope Curse 2,Movie,Horror Movies,2025-06-27,Central,35-44,Mobile,45.0,109,0.41,False,Netflix
+30018,2056,s509,A Land Imagined,Movie,Dramas,2025-02-15,South,35-44,Smart TV,57.0,85,0.67,True,Netflix
+12938,331,s2772,Uncorked,Movie,Dramas,2025-12-25,South,35-44,Tablet,45.0,128,0.35,False,Netflix
+40843,4099,s6627,Don't Be Afraid of the Dark,Movie,Horror Movies,2025-10-13,Central,35-44,Mobile,38.0,144,0.26,False,Netflix
+27920,3906,s8765,Wyatt Earp,Movie,Action & Adventure,2025-08-02,North,35-44,Laptop,53.0,108,0.49,True,Netflix
+30474,2034,s2948,Arrow,TV Show,Crime TV Shows,2025-02-20,Central,35-44,Mobile,25.0,88,0.28,False,Netflix
+36245,1414,s5070,The Shannara Chronicles,TV Show,TV Action & Adventure,2025-05-30,West,35-44,Laptop,5.0,23,0.22,False,Netflix
+40788,4399,s3884,The Outsiders,TV Show,Crime TV Shows,2025-10-19,Central,35-44,Laptop,80.0,82,0.98,True,Netflix
+2086,726,s1018,Dhobi Ghat (Mumbai Diaries),Movie,Dramas,2025-09-10,South,35-44,Laptop,39.0,48,0.81,False,Netflix
+7298,1693,s766,Xtreme,Movie,Action & Adventure,2025-09-22,East,35-44,Tablet,23.0,46,0.5,False,Netflix
+24993,499,s3522,Marianne,TV Show,International TV Shows,2025-12-24,Central,35-44,Laptop,69.0,70,0.99,False,Netflix
+39759,4808,s6951,Heartthrob,Movie,Thrillers,2025-07-07,South,35-44,Smart TV,34.0,73,0.47,False,Netflix
+23691,314,s8578,This Was Tomorrow,Movie,Documentaries,2025-04-17,West,35-44,Tablet,12.0,50,0.24,False,Netflix
+2948,3275,s7541,My Life My Story,TV Show,International TV Shows,2025-07-20,North,35-44,Laptop,44.0,44,1.0,True,Netflix
+34952,3332,s6540,Covered: Alive in Asia,Movie,Documentaries,2025-07-10,North,35-44,Tablet,76.0,89,0.85,False,Netflix
+35248,4874,s7348,Love on Delivery,Movie,Action & Adventure,2025-11-02,West,35-44,Mobile,60.0,65,0.92,True,Netflix
+36559,3969,s821,The Platform,TV Show,International TV Shows,2025-06-14,Central,35-44,Tablet,27.0,39,0.69,True,Netflix
+41503,3062,s1775,Hidden in Plain Sight,Movie,Dramas,2025-12-06,Central,35-44,Laptop,43.0,51,0.84,True,Netflix
+17317,262,s1625,The Da Vinci Code,Movie,Thrillers,2025-10-13,West,45-54,Smart TV,113.0,113,1.0,False,Netflix
+29904,4837,s1038,Tuesdays & Fridays,Movie,Comedies,2025-05-04,North,45-54,Tablet,80.0,111,0.72,True,Netflix
+1474,4818,s4550,Monty Python's Almost the Truth,TV Show,British TV Shows,2025-11-30,West,45-54,Mobile,34.0,88,0.39,True,Netflix
+14413,3939,s8807,Zubaan,Movie,Dramas,2025-10-13,East,45-54,Laptop,53.0,73,0.73,False,Netflix
+7647,871,s2283,One by Two,Movie,Comedies,2025-03-10,Central,45-54,Mobile,74.0,129,0.57,False,Netflix
+25298,3016,s5232,ID-0,TV Show,Anime Series,2025-05-12,South,45-54,Mobile,15.0,47,0.32,False,Netflix
+25725,1132,s3571,Game Over (Telugu Version),Movie,Horror Movies,2025-05-17,Unknown,45-54,Laptop,64.0,157,0.41,True,Netflix
+46189,3539,s6499,Click for Murder,TV Show,British TV Shows,2025-09-01,South,45-54,Tablet,30.0,90,0.33,False,Netflix
+6772,3361,s2286,Players,Movie,Action & Adventure,2025-04-07,West,45-54,Smart TV,97.0,158,0.61,False,Netflix
+36308,4004,s4625,The 3rd Eye,Movie,Horror Movies,2025-05-10,East,45-54,Tablet,75.0,81,0.93,True,Netflix
+28654,443,s5530,Slam,Movie,Comedies,2025-06-09,North,45-54,Smart TV,49.0,100,0.49,False,Netflix
+502,2584,s7369,Mad Men,TV Show,TV Dramas,2025-10-16,South,45-54,Tablet,40.0,54,0.74,False,Netflix
+38453,3124,s3859,The Wandering Earth,Movie,International Movies,2025-10-12,North,45-54,Tablet,30.0,80,0.38,True,Netflix
+13299,1995,s1088,Roohi,Movie,Comedies,2025-07-27,Central,45-54,Mobile,64.0,74,0.86,True,Netflix
+22645,371,s6066,A Wrinkle in Time,Movie,Children & Family Movies,2025-10-29,Central,45-54,Smart TV,125.0,148,0.84,False,Netflix
+20988,3468,s1006,Keymon and Nani in Space Adventure,Movie,Children & Family Movies,2025-11-05,Central,45-54,Mobile,39.0,46,0.85,False,Netflix
+19733,3645,s3573,The Girl Allergic to Wi-Fi,Movie,International Movies,2025-07-10,East,45-54,Mobile,28.0,50,0.56,False,Netflix
+22376,3384,s2089,Unknown Origins,Movie,International Movies,2025-10-07,North,45-54,Tablet,18.0,38,0.47,False,Netflix
+36446,447,s2956,The Silent War,Movie,Dramas,2025-12-24,West,45-54,Laptop,99.0,155,0.64,False,Netflix
+1656,3100,s2497,Honeytrap,Movie,Dramas,2025-02-14,North,45-54,Laptop,23.0,58,0.4,False,Netflix
+21914,2887,s1315,Chappelle's Show,TV Show,TV Comedies,2025-06-23,North,45-54,Laptop,20.0,45,0.44,False,Netflix
+32991,32,s410,Chhota Bheem & Krishna: Pataliputra- City of the Dead,Movie,Children & Family Movies,2025-08-18,East,45-54,Mobile,79.0,97,0.81,False,Netflix
+6454,719,s573,Hampstead,Movie,Comedies,2025-01-11,North,45-54,Mobile,48.0,175,0.27,True,Netflix
+30769,328,s889,The Upshaws - The Afterparty,Movie,Comedies,2025-02-08,North,45-54,Mobile,33.0,93,0.35,True,Netflix
+18304,3349,s499,Clash,Movie,Dramas,2025-08-02,South,45-54,Tablet,83.0,158,0.53,True,Netflix
+39946,3034,s2366,Alexandria ... Why?,Movie,Classic Movies,2025-10-25,Central,45-54,Laptop,94.0,171,0.55,True,Netflix
+41699,811,s3826,Backdraft 2,Movie,Action & Adventure,2025-10-21,Central,45-54,Tablet,73.0,146,0.5,False,Netflix
+26933,3491,s6771,Flowering Heart,TV Show,Kids' TV,2025-04-24,North,45-54,Tablet,49.0,63,0.78,False,Netflix
+46313,514,s188,The Ingenuity of the Househusband,TV Show,International TV Shows,2025-06-13,South,45-54,Laptop,24.0,26,0.92,False,Netflix
+10411,1688,s3831,Merata: How Mum Decolonised the Screen,Movie,Documentaries,2025-07-04,South,45-54,Laptop,120.0,169,0.71,False,Netflix
+26431,217,s5242,Ghost Patrol,Movie,Children & Family Movies,2025-01-18,Central,45-54,Laptop,65.0,141,0.46,True,Netflix
+13867,3870,s2163,The Rain,TV Show,International TV Shows,2025-07-29,North,45-54,Laptop,26.0,70,0.37,False,Netflix
+44905,2340,s4867,Carlos Ballarta: Furia Ñera,Movie,Stand-Up Comedy,2025-04-02,South,45-54,Tablet,79.0,152,0.52,False,Netflix
+20729,48,s2524,Madam Secretary,TV Show,TV Dramas,2025-04-15,West,45-54,Mobile,20.0,26,0.77,False,Netflix
+42027,2140,s3391,Little Singham: Kaal Ki Tabaahi,Movie,Children & Family Movies,2025-06-19,West,45-54,Laptop,21.0,49,0.43,False,Netflix
+18325,1860,s3178,Triad Princess,TV Show,Crime TV Shows,2025-02-23,South,45-54,Mobile,31.0,71,0.44,True,Netflix
+15525,774,s2336,Seven (Telugu),Movie,Dramas,2025-05-24,West,45-54,Laptop,59.0,118,0.5,True,Netflix
+39775,1494,s4474,Jefe,Movie,Comedies,2025-12-20,Central,45-54,Smart TV,102.0,124,0.82,True,Netflix
+27302,4775,s6426,Casa de mi Padre,Movie,Comedies,2025-11-21,West,45-54,Smart TV,68.0,86,0.79,False,Netflix
+34667,4060,s3141,Isoken,Movie,Comedies,2025-07-14,South,45-54,Mobile,17.0,44,0.39,False,Netflix
+8191,468,s4138,Free Rein: Valentine's Day,Movie,Children & Family Movies,2025-07-22,North,45-54,Smart TV,32.0,119,0.27,False,Netflix
+41139,1584,s1045,High-Rise Invasion,TV Show,Anime Series,2025-10-24,West,45-54,Tablet,15.0,15,1.0,False,Netflix
+33102,4299,s4423,ABCD 2,Movie,Dramas,2025-08-27,East,45-54,Laptop,144.0,151,0.95,False,Netflix
+38823,2752,s3435,The Influence,Movie,Horror Movies,2025-03-07,South,45-54,Mobile,76.0,153,0.5,False,Netflix
+10879,854,s8785,Yoko and His Friends,Movie,Children & Family Movies,2025-11-01,North,45-54,Tablet,98.0,175,0.56,True,Netflix
+8032,3405,s3967,The Highwaymen,Movie,Dramas,2025-01-28,East,45-54,Smart TV,13.0,30,0.43,False,Netflix
+13142,503,s8356,The Hurt Business,Movie,Documentaries,2025-03-03,South,45-54,Laptop,21.0,57,0.37,False,Netflix
+8168,4768,s339,Hunter X Hunter (2011),TV Show,Anime Series,2025-12-31,West,45-54,Tablet,38.0,46,0.83,False,Netflix
+23127,4520,s5795,Louis C.K.: Hilarious,Movie,Movies,2025-01-27,Central,45-54,Laptop,80.0,130,0.62,False,Netflix
+16442,4079,s3377,My Next Guest with David Letterman and Shah Rukh Khan,Movie,International Movies,2025-11-14,East,45-54,Smart TV,58.0,74,0.78,False,Netflix
+473,1196,s4301,Once in a Lifetime Sessions with OneRepublic,Movie,Documentaries,2025-03-28,North,45-54,Smart TV,72.0,178,0.4,False,Netflix
+12579,4322,s8207,The Beat,TV Show,International TV Shows,2025-06-23,South,45-54,Laptop,21.0,67,0.31,False,Netflix
+195,3551,s7310,Lion's Heart,Movie,Action & Adventure,2025-05-20,South,45-54,Tablet,110.0,138,0.8,False,Netflix
+16410,2534,s4461,Sommore: The Reign Continues,Movie,Stand-Up Comedy,2025-02-12,North,45-54,Mobile,85.0,167,0.51,False,Netflix
+4975,4854,s8116,Suicide (Hitabdut),Movie,International Movies,2025-03-29,West,45-54,Mobile,34.0,39,0.87,True,Netflix
+18762,503,s3787,We Are Legends,Movie,Action & Adventure,2025-05-22,South,45-54,Smart TV,158.0,176,0.9,False,Netflix
+29125,3304,s6878,Good Luck,Movie,Dramas,2025-09-16,Central,45-54,Mobile,39.0,136,0.29,False,Netflix
+19008,461,s7724,Pekak,Movie,Dramas,2025-01-19,East,45-54,Tablet,57.0,74,0.77,True,Netflix
+43684,1506,s8675,Viceroy's House,Movie,Dramas,2025-05-16,West,45-54,Mobile,24.0,48,0.5,False,Netflix
+9698,3584,s4871,Hari Kondabolu: Warn Your Relatives,Movie,Stand-Up Comedy,2025-03-28,South,45-54,Laptop,42.0,52,0.81,False,Netflix
+36411,4597,s3241,Mike Birbiglia: What I Should Have Said Was Nothing: Tales from My Secret Public Journal,Movie,Stand-Up Comedy,2025-04-10,South,45-54,Tablet,23.0,40,0.57,False,Netflix
+1463,527,s1372,We Are: The Brooklyn Saints,TV Show,Docuseries,2025-03-19,East,45-54,Mobile,36.0,37,0.97,False,Netflix
+18271,2066,s1794,Sarah Cooper: Everything's Fine,Movie,Comedies,2025-03-21,North,45-54,Smart TV,19.0,46,0.41,False,Netflix
+6981,3096,s7649,Oliver Stone's Untold History of the United States,TV Show,Docuseries,2025-07-08,Central,45-54,Mobile,41.0,74,0.55,False,Netflix
+35205,1763,s354,The Haunting in Connecticut 2: Ghosts of Georgia,Movie,Horror Movies,2025-04-04,East,45-54,Laptop,19.0,38,0.5,False,Netflix
+46246,854,s1236,Pokémon Journeys: The Series,TV Show,Anime Series,2025-04-21,North,45-54,Tablet,39.0,79,0.49,False,Netflix
+20911,2756,s1060,House of Cards,TV Show,TV Dramas,2025-11-01,West,45-54,Tablet,31.0,38,0.82,True,Netflix
+39251,2162,s1801,Move,TV Show,Docuseries,2025-06-11,South,45-54,Laptop,42.0,90,0.47,False,Netflix
+44600,4810,s5341,LEGO Marvel Super Heroes: Avengers Reassembled!,Movie,Children & Family Movies,2025-07-16,Unknown,45-54,Laptop,58.0,143,0.41,False,Netflix
+25000,4802,s7769,Power Rangers Mystic Force,TV Show,Kids' TV,2025-08-19,West,45-54,Tablet,26.0,31,0.84,False,Netflix
+5324,854,s4741,Invisible,Movie,Dramas,2025-12-08,North,45-54,Laptop,58.0,90,0.64,False,Netflix
+46520,2189,s4315,Vir Das: Losing It,Movie,Stand-Up Comedy,2025-05-09,East,45-54,Tablet,46.0,75,0.61,False,Netflix
+32896,4818,s7902,Rumor Has It,Movie,Comedies,2025-11-19,West,45-54,Tablet,58.0,58,1.0,False,Netflix
+40092,2544,s7500,Monster High: New Ghoul at School,Movie,Children & Family Movies,2025-07-26,East,45-54,Tablet,13.0,31,0.42,True,Netflix
+27933,4034,s4203,Horrid Henry,TV Show,British TV Shows,2025-09-13,South,45-54,Laptop,22.0,43,0.51,True,Netflix
+40170,1608,s3736,Right Here Right Now,Movie,Comedies,2025-06-28,South,45-54,Tablet,10.0,41,0.24,True,Netflix
+17064,4021,s5094,Mustang Island,Movie,Comedies,2025-03-29,Central,45-54,Tablet,80.0,156,0.51,True,Netflix
+13271,1419,s2787,A Life of Speed: The Juan Manuel Fangio Story,Movie,Documentaries,2025-07-27,East,45-54,Tablet,40.0,78,0.51,True,Netflix
+44459,40,s1882,American Pie 9: Girls' Rules,Movie,Comedies,2025-01-09,East,45-54,Tablet,62.0,117,0.53,False,Netflix
+48069,90,s3747,Black Spot,TV Show,Crime TV Shows,2025-07-25,South,45-54,Mobile,25.0,52,0.48,False,Netflix
+35359,330,s7015,How to Be a Latin Lover,Movie,Comedies,2025-11-23,East,45-54,Laptop,58.0,130,0.45,True,Netflix
+2279,3873,s5979,Şubat,TV Show,Crime TV Shows,2025-01-03,West,45-54,Laptop,50.0,82,0.61,False,Netflix
+21284,3572,s2852,Uncovered,Movie,Dramas,2025-03-08,North,45-54,Laptop,51.0,53,0.96,True,Netflix
+29084,714,s5586,Tong: Memories,TV Show,International TV Shows,2025-06-03,West,45-54,Mobile,44.0,90,0.49,False,Netflix
+32812,4954,s8556,The Wedding Curse,Movie,Horror Movies,2025-11-18,East,45-54,Smart TV,101.0,142,0.71,False,Netflix
+16491,6,s5865,"Crouching Tiger, Hidden Dragon: Sword of Destiny",Movie,Action & Adventure,2025-06-14,North,45-54,Mobile,88.0,163,0.54,True,Netflix
+2839,2512,s639,Sex/Life,TV Show,Romantic TV Shows,2025-12-22,East,45-54,Mobile,72.0,77,0.94,False,Netflix
+2926,553,s8797,Yunus Emre,TV Show,International TV Shows,2025-11-29,East,45-54,Laptop,56.0,67,0.84,True,Netflix
+11122,4060,s5407,Unriddle,TV Show,Crime TV Shows,2025-01-02,South,45-54,Laptop,18.0,50,0.36,False,Netflix
+20004,1515,s649,Too Hot to Handle,TV Show,Reality TV,2025-07-22,Central,45-54,Mobile,22.0,30,0.73,False,Netflix
+4009,1113,s6584,Death at a Funeral,Movie,Comedies,2025-09-07,East,45-54,Mobile,54.0,161,0.34,True,Netflix
+36696,4098,s5887,Manson Family Vacation,Movie,Comedies,2025-02-25,East,45-54,Smart TV,45.0,139,0.32,False,Netflix
+4049,3019,s8241,The Cell,Movie,Action & Adventure,2025-09-01,Central,45-54,Smart TV,84.0,109,0.77,False,Netflix
+24532,2780,s5121,Cheuk Wan-Chi: Two Night Stand,TV Show,International TV Shows,2025-09-03,South,45-54,Laptop,19.0,26,0.73,False,Netflix
+49828,513,s4851,Ibiza,Movie,Comedies,2025-04-15,West,45-54,Smart TV,48.0,117,0.41,False,Netflix
+24870,3667,s207,"LSD: Love, Sex Aur Dhokha",Movie,Dramas,2025-05-27,East,45-54,Laptop,175.0,179,0.98,False,Netflix
+49207,3702,s5600,Rocky Handsome,Movie,Action & Adventure,2025-01-09,East,45-54,Mobile,64.0,180,0.36,False,Netflix
+26683,2525,s2723,Duplicate,Movie,Comedies,2025-11-20,North,45-54,Tablet,72.0,109,0.66,False,Netflix
+49671,1398,s633,Wanted,Movie,Comedies,2025-06-18,South,45-54,Tablet,140.0,143,0.98,False,Netflix
+40898,4115,s1289,Operation Finale,Movie,Dramas,2025-08-17,North,45-54,Laptop,74.0,107,0.69,True,Netflix
+12571,1800,s1523,Talentime,Movie,Dramas,2025-01-13,Central,45-54,Mobile,56.0,128,0.44,False,Netflix
+48567,782,s1124,Magical Andes,TV Show,Docuseries,2025-06-07,Unknown,45-54,Laptop,24.0,24,1.0,True,Netflix
+35954,618,s6755,Final Destination 2,Movie,Horror Movies,2025-08-21,East,45-54,Laptop,104.0,133,0.78,False,Netflix
+2425,4063,s4342,Helios,Movie,Action & Adventure,2025-07-11,South,45-54,Smart TV,137.0,156,0.88,False,Netflix
+8367,4115,s4450,Life in a ... Metro,Movie,Dramas,2025-05-04,North,45-54,Mobile,42.0,62,0.68,True,Netflix
+30757,403,s1317,Mundina Nildana,Movie,Dramas,2025-03-18,West,45-54,Tablet,98.0,119,0.82,False,Netflix
+42332,4459,s6014,300 Miles to Heaven,Movie,Dramas,2025-09-24,North,45-54,Laptop,52.0,110,0.47,False,Netflix
+33170,2371,s7049,I'll See You in My Dreams,Movie,Comedies,2025-04-29,West,45-54,Mobile,46.0,69,0.67,False,Netflix
+5423,4475,s5131,Jaal,Movie,Action & Adventure,2025-06-19,Central,45-54,Mobile,50.0,87,0.57,False,Netflix
+18204,1840,s6135,American Assassin,Movie,Action & Adventure,2025-05-02,East,45-54,Smart TV,64.0,100,0.64,False,Netflix
+31643,4924,s3661,Unrequited Love,TV Show,International TV Shows,2025-08-16,West,45-54,Smart TV,30.0,51,0.59,True,Netflix
+2686,2303,s6402,Cain and Abel,TV Show,International TV Shows,2025-05-05,East,45-54,Tablet,19.0,29,0.66,False,Netflix
+9842,4597,s4954,Metro,Movie,Dramas,2025-07-23,South,45-54,Laptop,50.0,172,0.29,False,Netflix
+39254,2371,s1336,The Sinner,TV Show,Crime TV Shows,2025-09-19,West,45-54,Tablet,25.0,67,0.37,False,Netflix
+34089,4775,s207,"LSD: Love, Sex Aur Dhokha",Movie,Dramas,2025-12-01,West,45-54,Tablet,159.0,173,0.92,False,Netflix
+39578,2784,s8146,Tahaan,Movie,Dramas,2025-09-30,East,45-54,Mobile,39.0,82,0.48,False,Netflix
+1973,2530,s1093,Dolly Parton: A MusiCares Tribute,Movie,Documentaries,2025-08-06,Central,45-54,Smart TV,155.0,161,0.96,False,Netflix
+49293,3530,s4309,The Innocent Man,TV Show,Crime TV Shows,2025-03-23,South,45-54,Laptop,14.0,54,0.26,True,Netflix
+37627,477,s5975,แผนร้ายนายเจ้าเล่ห์,TV Show,International TV Shows,2025-08-20,North,45-54,Tablet,11.0,18,0.61,False,Netflix
+42206,3877,s2375,Stray Bullet,Movie,Dramas,2025-06-02,West,45-54,Mobile,36.0,63,0.57,False,Netflix
+24814,4280,s8302,The First Wives Club,Movie,Comedies,2025-06-11,North,45-54,Tablet,98.0,134,0.73,False,Netflix
+33627,3921,s3121,Ultraviolet,TV Show,Crime TV Shows,2025-09-03,South,45-54,Smart TV,34.0,35,0.97,False,Netflix
+4343,2512,s7235,Krisha,Movie,Dramas,2025-08-23,East,45-54,Tablet,138.0,141,0.98,True,Netflix
+30971,1456,s1286,Vincenzo,TV Show,International TV Shows,2025-05-13,West,45-54,Smart TV,41.0,62,0.66,False,Netflix
+25384,1246,s584,No Strings Attached,Movie,Comedies,2025-12-13,East,45-54,Tablet,162.0,175,0.93,True,Netflix
+19245,3690,s5018,Trailer Park Boys Live In F**kin' Dublin,Movie,Movies,2025-06-20,East,45-54,Mobile,84.0,107,0.79,False,Netflix
+11052,2338,s1109,Irul,Movie,International Movies,2025-11-10,West,45-54,Mobile,129.0,163,0.79,False,Netflix
+33898,525,s6138,American Crime,TV Show,Crime TV Shows,2025-06-14,North,45-54,Tablet,62.0,83,0.75,True,Netflix
+18996,1257,s5605,The Fury of a Patient Man,Movie,International Movies,2025-04-06,South,45-54,Laptop,98.0,161,0.61,True,Netflix
+41932,2911,s1179,Jiu Jitsu,Movie,Action & Adventure,2025-10-14,West,45-54,Laptop,45.0,66,0.68,False,Netflix
+34693,2584,s1871,My Step Dad: The Hippie,Movie,Comedies,2025-08-19,South,45-54,Tablet,121.0,132,0.92,False,Netflix
+47133,2784,s5840,Sofía Niño de Rivera: Exposed,Movie,Stand-Up Comedy,2025-07-14,Unknown,45-54,Tablet,32.0,110,0.29,False,Netflix
+24452,3274,s2734,Kapoor & Sons,Movie,Comedies,2025-06-03,South,45-54,Smart TV,162.0,164,0.99,False,Netflix
+28191,719,s7205,Killers,Movie,Action & Adventure,2025-12-17,North,45-54,Mobile,61.0,69,0.88,False,Netflix
+27733,3354,s6251,Bates Motel,TV Show,Crime TV Shows,2025-05-25,West,45-54,Mobile,44.0,49,0.9,True,Netflix
+38678,4159,s5665,3 Türken & ein Baby,Movie,Comedies,2025-03-06,East,45-54,Smart TV,21.0,72,0.29,False,Netflix
+40699,1977,s36,The Father Who Moves Mountains,Movie,Dramas,2025-03-17,North,45-54,Smart TV,80.0,94,0.85,False,Netflix
+17257,2082,s6100,Agatha and the Truth of Murder,Movie,Dramas,2025-09-15,South,45-54,Smart TV,74.0,81,0.91,False,Netflix
+26752,1252,s7398,Manhattan Romance,Movie,Comedies,2025-11-16,Central,45-54,Laptop,42.0,129,0.33,True,Netflix
+12936,2580,s5615,Daniel Sosa: Sosafado,Movie,Stand-Up Comedy,2025-04-29,East,45-54,Laptop,82.0,118,0.69,False,Netflix
+29218,2982,s5598,Tini: The New Life of Violetta,Movie,Children & Family Movies,2025-07-12,Central,45-54,Mobile,65.0,92,0.71,True,Netflix
+44010,1118,s8066,Speech & Debate,Movie,Comedies,2025-07-31,South,45-54,Tablet,44.0,156,0.28,False,Netflix
+19655,4454,s1839,In a Valley of Violence,Movie,Action & Adventure,2025-12-10,Central,45-54,Mobile,114.0,130,0.88,False,Netflix
+1187,2245,s7126,Jericho,TV Show,Classic & Cult TV,2025-07-30,South,45-54,Laptop,48.0,70,0.69,False,Netflix
+1734,4791,s3690,Bangkok Love Stories: Plead,TV Show,International TV Shows,2025-03-22,Central,45-54,Smart TV,37.0,37,1.0,True,Netflix
+39725,721,s7194,Kicking and Screaming,Movie,Comedies,2025-03-05,Central,45-54,Tablet,42.0,93,0.45,False,Netflix
+13761,3221,s2589,Oh Yuck,TV Show,Kids' TV,2025-06-28,South,45-54,Tablet,16.0,32,0.5,True,Netflix
+23488,1291,s242,Manifest,TV Show,TV Dramas,2025-07-02,North,45-54,Mobile,6.0,25,0.24,False,Netflix
+48812,2965,s269,Unroyal,Movie,Dramas,2025-06-14,South,45-54,Mobile,19.0,76,0.25,True,Netflix
+23863,3427,s1663,The Suit,Movie,Action & Adventure,2025-02-09,West,45-54,Mobile,56.0,129,0.43,True,Netflix
+5176,645,s7121,Japanese Style Originator,TV Show,International TV Shows,2025-11-18,Central,45-54,Smart TV,28.0,86,0.33,False,Netflix
+18182,3191,s1909,Food Wars!: Shokugeki no Soma,TV Show,Anime Series,2025-12-07,North,45-54,Smart TV,39.0,50,0.78,True,Netflix
+31838,248,s3856,The Writer,TV Show,Crime TV Shows,2025-11-10,West,45-54,Smart TV,42.0,80,0.52,False,Netflix
+9917,2418,s6384,Bruno and Boots: The Wizzle War,Movie,Children & Family Movies,2025-11-19,West,45-54,Laptop,81.0,168,0.48,False,Netflix
+38347,3580,s1693,America's Next Top Model,TV Show,Reality TV,2025-09-05,East,45-54,Smart TV,28.0,87,0.32,False,Netflix
+22442,1709,s93,Into the Night,TV Show,International TV Shows,2025-02-27,South,45-54,Laptop,29.0,84,0.35,False,Netflix
+23571,3428,s4250,Tom Papa Live in New York City,Movie,Stand-Up Comedy,2025-04-12,North,45-54,Mobile,123.0,173,0.71,True,Netflix
+30575,217,s7637,Occupation,Movie,Action & Adventure,2025-05-04,Central,45-54,Laptop,107.0,153,0.7,True,Netflix
+7558,4162,s5811,I'll Sleep When I'm Dead,Movie,Documentaries,2025-12-28,East,45-54,Tablet,86.0,90,0.96,True,Netflix
+11602,2022,s703,Silver Linings Playbook,Movie,Comedies,2025-03-15,East,45-54,Mobile,138.0,146,0.95,True,Netflix
+14504,2489,s1907,Evil,TV Show,TV Dramas,2025-02-27,South,45-54,Laptop,17.0,37,0.46,False,Netflix
+13953,4787,s5547,Five Nights in Maine,Movie,Dramas,2025-04-04,Central,45-54,Smart TV,117.0,172,0.68,False,Netflix
+18930,3767,s1997,The Paramedic,Movie,Dramas,2025-07-07,West,45-54,Laptop,86.0,89,0.97,False,Netflix
+20481,4507,s1865,Kipo and the Age of Wonderbeasts,TV Show,Kids' TV,2025-11-30,Central,45-54,Mobile,29.0,42,0.69,True,Netflix
+10815,3367,s6043,A Kind of Murder,Movie,Thrillers,2025-03-05,North,45-54,Mobile,51.0,98,0.52,False,Netflix
+2690,1283,s30,Paranoia,Movie,Thrillers,2025-12-11,West,45-54,Tablet,70.0,171,0.41,False,Netflix
+16095,3438,s2494,Anchor Baby,Movie,Dramas,2025-11-29,East,45-54,Tablet,56.0,64,0.88,True,Netflix
+22021,4114,s7791,Prelude to War,Movie,Classic Movies,2025-02-24,West,45-54,Tablet,51.0,85,0.6,False,Netflix
+45275,2241,s2597,What a Girl Wants,Movie,Children & Family Movies,2025-02-27,Central,45-54,Smart TV,95.0,106,0.9,False,Netflix
+49866,3993,s2215,Sinatra: All or Nothing at All,TV Show,Docuseries,2025-01-08,Central,45-54,Tablet,84.0,87,0.97,False,Netflix
+44364,3025,s1420,Last Tango in Halifax,TV Show,British TV Shows,2025-07-07,Central,45-54,Laptop,4.0,18,0.22,False,Netflix
+6982,1315,s4030,Bangkok Love Stories: Hey You!,TV Show,International TV Shows,2025-01-24,East,45-54,Laptop,14.0,52,0.27,False,Netflix
+42072,292,s7746,"Pizza, birra, faso",Movie,Dramas,2025-08-18,North,45-54,Tablet,47.0,120,0.39,False,Netflix
+33045,3377,s4062,Sarvam Thaala Mayam (Tamil Version),Movie,Dramas,2025-11-23,West,45-54,Mobile,157.0,169,0.93,True,Netflix
+47181,1495,s470,American Woman,Movie,Dramas,2025-06-19,Central,45-54,Laptop,77.0,109,0.71,False,Netflix
+18437,4222,s6985,Holidays,Movie,Comedies,2025-01-13,North,45-54,Tablet,90.0,149,0.6,False,Netflix
+4540,4954,s293,Quartet,Movie,Comedies,2025-06-30,East,45-54,Laptop,39.0,55,0.71,False,Netflix
+31549,3428,s3088,Yanxi Palace: Princess Adventures,TV Show,International TV Shows,2025-06-12,North,45-54,Laptop,27.0,78,0.35,False,Netflix
+21539,1872,s1038,Tuesdays & Fridays,Movie,Comedies,2025-07-29,South,45-54,Laptop,136.0,148,0.92,False,Netflix
+12438,3050,s8063,Space Racers,TV Show,Kids' TV,2025-07-28,Central,45-54,Smart TV,31.0,81,0.38,False,Netflix
+27539,23,s1189,Get the Goat,Movie,Action & Adventure,2025-01-15,Central,45-54,Laptop,66.0,176,0.38,False,Netflix
+14001,1947,s1651,Shawn Mendes: Live in Concert,Movie,Music & Musicals,2025-10-25,Central,45-54,Tablet,37.0,56,0.66,True,Netflix
+4037,2022,s1200,Savages,Movie,Dramas,2025-04-22,East,45-54,Mobile,32.0,37,0.86,False,Netflix
+7258,2534,s4771,Going for Gold,Movie,Children & Family Movies,2025-04-21,North,45-54,Tablet,38.0,54,0.7,False,Netflix
+45460,2976,s1912,Human Nature,Movie,Documentaries,2025-04-28,Central,45-54,Smart TV,108.0,144,0.75,False,Netflix
+32281,4722,s2384,The Chase,TV Show,Reality TV,2025-05-31,Central,45-54,Tablet,14.0,30,0.47,True,Netflix
+18336,2425,s5115,Desire,Movie,Dramas,2025-10-24,West,45-54,Smart TV,45.0,142,0.32,False,Netflix
+45877,4946,s4952,Loaded,TV Show,British TV Shows,2025-03-16,West,45-54,Tablet,12.0,34,0.35,True,Netflix
+49084,389,s4451,Marc Maron: Thinky Pain,Movie,Stand-Up Comedy,2025-11-17,East,45-54,Tablet,32.0,62,0.52,False,Netflix
+4100,3364,s8623,Tremors 2: Aftershocks,Movie,Comedies,2025-05-17,West,45-54,Laptop,90.0,109,0.83,True,Netflix
+41146,2326,s8576,This Is My Love,TV Show,International TV Shows,2025-06-23,West,45-54,Smart TV,69.0,84,0.82,False,Netflix
+9361,650,s8309,The Force,Movie,Documentaries,2025-06-17,West,45-54,Tablet,48.0,65,0.74,False,Netflix
+41663,611,s7956,Scary Movie,Movie,Comedies,2025-04-14,East,45-54,Laptop,72.0,160,0.45,False,Netflix
+47695,3610,s1026,Bakugan: Geogan Rising,TV Show,Anime Series,2025-07-22,East,45-54,Laptop,15.0,22,0.68,False,Netflix
+1721,659,s6555,Dagh Ujala,Movie,Dramas,2025-01-21,Central,45-54,Mobile,47.0,79,0.59,False,Netflix
+42834,546,s1210,Just In Time,Movie,Comedies,2025-03-29,Central,45-54,Laptop,105.0,118,0.89,True,Netflix
+12295,966,s4752,Extinction,Movie,Action & Adventure,2025-02-24,North,45-54,Laptop,60.0,122,0.49,False,Netflix
+20010,2179,s956,Under Siege,Movie,Action & Adventure,2025-08-30,West,45-54,Mobile,58.0,137,0.42,True,Netflix
+11111,3349,s8531,The Tigers of Scotland,Movie,Documentaries,2025-01-10,South,45-54,Mobile,28.0,59,0.47,False,Netflix
+45784,1398,s5394,Breakout,TV Show,International TV Shows,2025-03-14,South,45-54,Smart TV,37.0,44,0.84,False,Netflix
+11801,4768,s6563,Dante's Peak,Movie,Action & Adventure,2025-11-17,West,45-54,Smart TV,33.0,75,0.44,False,Netflix
+47836,33,s517,Girl from Nowhere,TV Show,International TV Shows,2025-11-01,East,45-54,Laptop,64.0,74,0.86,True,Netflix
+42140,3717,s1783,Suburra: Blood on Rome,TV Show,Crime TV Shows,2025-03-25,East,45-54,Laptop,34.0,74,0.46,False,Netflix
+28071,3458,s7924,Sakhi,Movie,Dramas,2025-10-02,Central,45-54,Laptop,73.0,157,0.46,False,Netflix
+4511,1149,s7063,Incir Receli 2,Movie,Dramas,2025-06-13,East,45-54,Tablet,37.0,121,0.31,False,Netflix
+30807,3959,s3295,Greatest Events of WWII in Colour,TV Show,British TV Shows,2025-09-09,South,45-54,Smart TV,9.0,35,0.26,False,Netflix
+30850,200,s4482,Baahubali: The Beginning (English Version),Movie,Action & Adventure,2025-12-05,Central,45-54,Mobile,99.0,145,0.68,False,Netflix
+44574,3505,s4189,Echcharikkai,Movie,International Movies,2025-06-26,North,45-54,Smart TV,46.0,58,0.79,False,Netflix
+40565,4293,s3973,Danur: I Can See Ghosts,Movie,Horror Movies,2025-11-20,West,45-54,Tablet,60.0,106,0.57,False,Netflix
+47642,2524,s5264,Dark Matter,TV Show,TV Sci-Fi & Fantasy,2025-01-22,Central,45-54,Laptop,24.0,54,0.44,False,Netflix
+16543,2064,s6275,Behind the Curtain: Todrick Hall,Movie,Documentaries,2025-02-18,West,45-54,Mobile,34.0,65,0.52,False,Netflix
+7267,732,s5321,Dinotrux,TV Show,Kids' TV,2025-09-28,Central,45-54,Laptop,5.0,19,0.26,True,Netflix
+19714,1338,s7398,Manhattan Romance,Movie,Comedies,2025-11-26,West,45-54,Smart TV,61.0,77,0.79,False,Netflix
+23838,309,s7005,Hot Property,Movie,Comedies,2025-03-02,Central,45-54,Tablet,88.0,148,0.59,True,Netflix
+39072,4869,s6327,Black Site Delta,Movie,Action & Adventure,2025-03-18,South,55+,Smart TV,42.0,168,0.25,False,Netflix
+22759,2174,s3236,Shot Caller,Movie,Dramas,2025-11-15,West,55+,Tablet,116.0,175,0.66,True,Netflix
+45035,2147,s6650,Dries,Movie,Documentaries,2025-07-17,West,55+,Tablet,74.0,79,0.94,False,Netflix
+26913,453,s551,Fear Street Part 1: 1994,Movie,Horror Movies,2025-11-13,Central,55+,Smart TV,25.0,70,0.36,False,Netflix
+10835,1438,s5233,Kibaoh Klashers,TV Show,Kids' TV,2025-07-23,West,55+,Laptop,70.0,90,0.78,False,Netflix
+40181,1544,s3640,Girls With Balls,Movie,Comedies,2025-11-09,East,55+,Mobile,53.0,58,0.91,True,Netflix
+5863,4490,s1673,Voices of Fire,TV Show,Docuseries,2025-06-07,Central,55+,Tablet,13.0,36,0.36,True,Netflix
+16916,2637,s6181,Apollo 18,Movie,Horror Movies,2025-05-25,North,55+,Smart TV,56.0,80,0.7,True,Netflix
+10834,2219,s4810,Kiss Me First,TV Show,British TV Shows,2025-03-08,South,55+,Mobile,10.0,15,0.67,True,Netflix
+27784,2932,s1121,Kingsglaive: Final Fantasy XV,Movie,Action & Adventure,2025-03-15,South,55+,Laptop,50.0,151,0.33,True,Netflix
+41254,3057,s7202,Kill Ratio,Movie,Action & Adventure,2025-07-23,West,55+,Smart TV,59.0,101,0.58,False,Netflix
+41242,4356,s5679,Ricardo O'Farrill: Abrazo navideño,Movie,Stand-Up Comedy,2025-05-10,South,55+,Laptop,60.0,71,0.85,True,Netflix
+33064,2686,s7569,Nature: Animals With Cameras,TV Show,Docuseries,2025-10-19,South,55+,Smart TV,19.0,23,0.83,True,Netflix
+25102,4264,s2480,The Lovebirds,Movie,Action & Adventure,2025-01-10,North,55+,Tablet,67.0,108,0.62,False,Netflix
+48617,685,s1898,Serious Men,Movie,Comedies,2025-03-31,Central,55+,Laptop,160.0,170,0.94,False,Netflix
+20861,1984,s3193,Eastsiders,TV Show,TV Comedies,2025-09-04,West,55+,Mobile,69.0,82,0.84,False,Netflix
+24011,4809,s5206,The Mist,TV Show,TV Dramas,2025-12-25,North,55+,Laptop,39.0,49,0.8,False,Netflix
+7741,1922,s8791,You Don't Mess with the Zohan,Movie,Action & Adventure,2025-10-16,South,55+,Mobile,159.0,161,0.99,False,Netflix
+27335,230,s3100,Grand-Daddy Day Care,Movie,Children & Family Movies,2025-05-25,Central,55+,Tablet,103.0,147,0.7,True,Netflix
+44079,885,s2771,True: Wuzzle Wegg Day,Movie,Children & Family Movies,2025-12-21,Central,55+,Tablet,84.0,119,0.71,True,Netflix
+5484,820,s999,Searching For Sheela,Movie,Documentaries,2025-09-17,Central,55+,Mobile,131.0,172,0.76,False,Netflix
+28806,1887,s6729,Ezel,TV Show,Crime TV Shows,2025-10-22,Central,55+,Laptop,29.0,36,0.81,False,Netflix
+18380,3001,s8199,The Autopsy of Jane Doe,Movie,Horror Movies,2025-03-26,East,55+,Tablet,137.0,156,0.88,False,Netflix
+8758,4315,s3844,Away From Home,TV Show,International TV Shows,2025-03-10,East,55+,Mobile,29.0,34,0.85,False,Netflix
+28944,1397,s7965,Searching for Bobby Fischer,Movie,Children & Family Movies,2025-06-05,South,55+,Mobile,52.0,111,0.47,False,Netflix
+31655,2215,s7374,Maddman: The Steve Madden Story,Movie,Documentaries,2025-06-18,North,55+,Laptop,72.0,148,0.49,False,Netflix
+18102,310,s2507,Omar & Salma 2,Movie,Comedies,2025-01-19,North,55+,Tablet,62.0,82,0.76,True,Netflix
+14035,2230,s3425,"Martin Matte: La vie, la mort...eh la la..!",Movie,Stand-Up Comedy,2025-12-29,East,55+,Tablet,37.0,126,0.29,False,Netflix
+40250,2690,s68,Saved by the Bell,TV Show,Kids' TV,2025-11-04,East,55+,Smart TV,49.0,51,0.96,False,Netflix
+11261,3867,s7011,House of Z,Movie,Documentaries,2025-08-11,East,55+,Mobile,58.0,152,0.38,False,Netflix
+17945,2104,s6433,Catching the Sun,Movie,Documentaries,2025-01-10,East,55+,Tablet,67.0,71,0.94,False,Netflix
+46348,4973,s6073,Aajcha Divas Majha,Movie,Comedies,2025-03-31,East,55+,Laptop,101.0,134,0.75,False,Netflix
+17729,2932,s2468,I'm No Longer Here,Movie,Dramas,2025-08-23,South,55+,Mobile,31.0,59,0.53,True,Netflix
+47409,4664,s2392,Milea,Movie,Dramas,2025-01-30,East,55+,Laptop,76.0,132,0.58,False,Netflix
+36983,3687,s1537,Incarnate,Movie,Horror Movies,2025-05-03,West,55+,Laptop,116.0,119,0.97,True,Netflix
+45469,3110,s8057,Son of a Gun,Movie,Action & Adventure,2025-10-29,North,55+,Smart TV,61.0,102,0.6,False,Netflix
+7579,1391,s7059,Immoral Tales,Movie,Dramas,2025-09-27,Central,55+,Tablet,109.0,110,0.99,True,Netflix
+12931,3618,s8740,Why We Fight: The Battle of Russia,Movie,Documentaries,2025-09-06,East,55+,Laptop,69.0,161,0.43,True,Netflix
+39765,4835,s7668,Only God Forgives,Movie,Cult Movies,2025-12-25,North,55+,Laptop,29.0,116,0.25,False,Netflix
+49726,455,s7409,Married at First Sight,TV Show,Reality TV,2025-07-14,North,55+,Laptop,10.0,35,0.29,False,Netflix
+36140,3429,s2160,Work It,Movie,Comedies,2025-03-20,South,55+,Mobile,94.0,149,0.63,False,Netflix
+44825,1418,s4924,All The Reasons To Forget,Movie,Comedies,2025-06-23,South,55+,Mobile,16.0,62,0.26,False,Netflix
+35497,4260,s5496,Simplemente Manu NNa,Movie,Stand-Up Comedy,2025-09-24,West,55+,Mobile,133.0,175,0.76,False,Netflix
+27663,2546,s2382,Last Flight to Abuja,Movie,Dramas,2025-07-20,South,55+,Smart TV,42.0,45,0.93,True,Netflix
+10933,2755,s3457,Super Monsters: Vida's First Halloween,Movie,Children & Family Movies,2025-11-24,South,55+,Mobile,49.0,106,0.46,False,Netflix
+15447,1072,s7841,Rebelde,TV Show,International TV Shows,2025-11-28,West,55+,Laptop,29.0,55,0.53,False,Netflix
+42385,3575,s220,EDENS ZERO,TV Show,Anime Series,2025-11-21,North,55+,Mobile,80.0,81,0.99,False,Netflix
+37904,1372,s1086,Night in Paradise,Movie,Dramas,2025-08-08,West,55+,Laptop,101.0,130,0.78,False,Netflix
+16934,4250,s8599,"To Wong Foo, Thanks for Everything! Julie Newmar",Movie,Comedies,2025-07-22,East,55+,Smart TV,84.0,97,0.87,False,Netflix
+639,3926,s2510,Tarek's Situation,Movie,Comedies,2025-07-04,West,55+,Smart TV,104.0,146,0.71,False,Netflix
+36450,1805,s5799,Jandino: Whatever it Takes,Movie,Stand-Up Comedy,2025-05-14,North,55+,Laptop,83.0,119,0.7,False,Netflix
+1336,1843,s4023,More to Say,TV Show,International TV Shows,2025-01-18,West,55+,Mobile,24.0,48,0.5,True,Netflix
+22536,4926,s7725,Penelope,Movie,Children & Family Movies,2025-12-29,West,55+,Smart TV,97.0,135,0.72,False,Netflix
+32748,2981,s664,Charité at War,TV Show,International TV Shows,2025-12-12,East,55+,Laptop,29.0,83,0.35,False,Netflix
+1827,3452,s3189,A Cinderella Story: Christmas Wish,Movie,Children & Family Movies,2025-05-18,West,55+,Tablet,59.0,97,0.61,True,Netflix
+235,4243,s7936,Sarah's Key,Movie,Dramas,2025-12-18,East,55+,Smart TV,31.0,58,0.53,False,Netflix
+40746,3714,s1513,Rhys Nicholson Live at the Athenaeum,Movie,Stand-Up Comedy,2025-11-10,West,55+,Laptop,33.0,66,0.5,False,Netflix
+47099,4635,s6727,Eyyvah Eyyvah 2,Movie,Comedies,2025-06-29,North,55+,Smart TV,61.0,151,0.4,True,Netflix
+507,3196,s7980,Secrets of Westminster,Movie,Documentaries,2025-11-07,North,55+,Mobile,58.0,93,0.62,False,Netflix
+5875,145,s481,Finding Hubby,Movie,Comedies,2025-12-01,North,55+,Mobile,61.0,82,0.74,False,Netflix
+24048,1082,s1911,"Good Morning, Verônica",TV Show,Crime TV Shows,2025-03-17,West,55+,Tablet,39.0,42,0.93,False,Netflix
+12627,4230,s692,So Not Worth It,TV Show,International TV Shows,2025-12-17,Central,55+,Mobile,36.0,39,0.92,False,Netflix
+32861,792,s8650,Two Lovers and a Bear,Movie,Dramas,2025-02-27,Central,55+,Tablet,98.0,108,0.91,False,Netflix
+27233,41,s8307,The Flying Guillotine,Movie,Action & Adventure,2025-11-27,South,55+,Tablet,90.0,98,0.92,False,Netflix
+3487,2219,s3241,Mike Birbiglia: What I Should Have Said Was Nothing: Tales from My Secret Public Journal,Movie,Stand-Up Comedy,2025-07-15,South,55+,Mobile,39.0,69,0.57,False,Netflix
+11671,1922,s4847,The Break with Michelle Wolf,TV Show,Stand-Up Comedy & Talk Shows,2025-11-14,South,55+,Tablet,10.0,20,0.5,False,Netflix
+4015,3425,s362,Charmed,TV Show,TV Dramas,2025-02-08,North,55+,Laptop,28.0,32,0.88,True,Netflix
+31211,2711,s8258,The Cravings,TV Show,International TV Shows,2025-07-07,South,55+,Mobile,24.0,71,0.34,False,Netflix
+31864,1615,s2776,Happy Old Year,Movie,Dramas,2025-05-31,West,55+,Tablet,55.0,89,0.62,True,Netflix
+17692,4602,s1227,The Houseboat,TV Show,Docuseries,2025-12-26,East,55+,Tablet,54.0,71,0.76,False,Netflix
+48247,2509,s6234,Barbecue,Movie,Documentaries,2025-02-18,West,55+,Mobile,29.0,67,0.43,False,Netflix
+22907,2424,s532,Rise: Ini Kalilah,Movie,Dramas,2025-07-07,South,55+,Tablet,15.0,41,0.37,False,Netflix
+49420,2634,s3557,Kardec,Movie,Dramas,2025-10-31,East,55+,Tablet,83.0,125,0.66,False,Netflix
+9070,3808,s1750,Christmas Break-In,Movie,Children & Family Movies,2025-02-11,West,55+,Smart TV,55.0,143,0.38,False,Netflix
+15445,3669,s120,Here and There,Movie,Dramas,2025-06-15,Central,55+,Laptop,97.0,109,0.89,True,Netflix
+13258,4048,s6758,Fireflies,Movie,Dramas,2025-09-10,West,55+,Laptop,39.0,59,0.66,False,Netflix
+27776,893,s2958,Hum Aapke Hain Koun,Movie,Classic Movies,2025-01-23,East,55+,Laptop,100.0,103,0.97,False,Netflix
+14787,191,s2615,Boushkash,Movie,Comedies,2025-07-16,North,55+,Smart TV,26.0,37,0.7,False,Netflix
+28873,1530,s2810,Search Party,Movie,Comedies,2025-03-18,West,55+,Laptop,63.0,64,0.98,False,Netflix
+26958,2602,s6582,Dear Dracula,Movie,Children & Family Movies,2025-01-18,West,55+,Laptop,38.0,54,0.7,True,Netflix
+10188,644,s2242,The Business of Drugs,TV Show,Docuseries,2025-04-27,North,55+,Mobile,44.0,61,0.72,True,Netflix
+32573,779,s5282,Joaquín Reyes: Una y no más,Movie,Stand-Up Comedy,2025-02-12,West,55+,Tablet,28.0,48,0.58,False,Netflix
+40894,4871,s7180,Kevin Hart: Let Me Explain,Movie,Stand-Up Comedy,2025-01-11,East,55+,Mobile,37.0,46,0.8,True,Netflix
+38532,3640,s7492,Monster High: Escape from Skull Shores,Movie,Children & Family Movies,2025-12-13,West,55+,Laptop,116.0,176,0.66,True,Netflix
+42067,1969,s7004,Hot Bot,Movie,Comedies,2025-10-16,South,55+,Laptop,52.0,69,0.75,False,Netflix
+27838,4472,s3840,The Princess Weiyoung,TV Show,International TV Shows,2025-09-19,West,55+,Laptop,50.0,77,0.65,False,Netflix
+48976,3357,s2586,Medici: Masters of Florence,TV Show,International TV Shows,2025-01-21,East,55+,Mobile,19.0,34,0.56,False,Netflix
+2359,3429,s4999,Gad Elmaleh: American Dream,Movie,Stand-Up Comedy,2025-09-07,South,55+,Mobile,60.0,135,0.44,True,Netflix
+20117,4746,s5792,"Tomasz Jachimek, Jacek Stramik Laugh at Live",Movie,Stand-Up Comedy,2025-09-02,Central,55+,Smart TV,164.0,170,0.96,False,Netflix
+16687,1025,s3125,"Sincerely Yours, Dhaka",Movie,Comedies,2025-01-19,West,55+,Mobile,20.0,78,0.26,True,Netflix
+8331,3748,s5877,Marco Polo: One Hundred Eyes,Movie,Movies,2025-07-16,South,55+,Laptop,50.0,93,0.54,False,Netflix
+34691,4882,s1091,Story of Kale: When Someone's in Love,Movie,Dramas,2025-02-16,North,55+,Laptop,137.0,178,0.77,True,Netflix
+29516,4249,s565,Boogie Nights,Movie,Comedies,2025-01-05,South,55+,Laptop,64.0,83,0.77,True,Netflix
+44236,4080,s6619,Diva Brides,TV Show,British TV Shows,2025-07-25,Central,55+,Smart TV,56.0,88,0.64,False,Netflix
+45062,3510,s3157,Zero Hour,Movie,International Movies,2025-09-22,Central,55+,Mobile,8.0,32,0.25,False,Netflix
+10772,2547,s76,You vs. Wild: Out Cold,Movie,Children & Family Movies,2025-03-28,North,55+,Tablet,49.0,143,0.34,False,Netflix
+6207,658,s8419,The Mayor,Movie,Dramas,2025-11-25,East,55+,Laptop,54.0,158,0.34,False,Netflix
+11127,2234,s8096,Stonehearst Asylum,Movie,Horror Movies,2025-10-03,East,55+,Mobile,31.0,53,0.58,False,Netflix
+47504,415,s6983,Hokkabaz,Movie,Comedies,2025-06-13,Central,55+,Tablet,41.0,107,0.38,False,Netflix
+37662,2845,s6622,Dolphin Kick,Movie,Children & Family Movies,2025-06-21,West,55+,Mobile,79.0,82,0.96,True,Netflix
+36246,4036,s5527,Bibi & Tina,Movie,Children & Family Movies,2025-03-12,East,55+,Smart TV,60.0,128,0.47,False,Netflix
+24624,4532,s3360,Mehandi Circus,Movie,Dramas,2025-01-26,South,55+,Mobile,94.0,106,0.89,True,Netflix
+29915,2794,s4912,The Rachel Divide,Movie,Documentaries,2025-04-16,South,55+,Smart TV,44.0,69,0.64,False,Netflix
+10499,3350,s3909,About Time,Movie,Comedies,2025-03-29,North,55+,Smart TV,58.0,130,0.45,True,Netflix
+6937,939,s7845,Red Dawn,Movie,Action & Adventure,2025-05-31,South,55+,Laptop,90.0,99,0.91,True,Netflix
+22659,1306,s1088,Roohi,Movie,Comedies,2025-09-10,West,55+,Laptop,40.0,141,0.28,False,Netflix
+7294,884,s1277,M8 - When Death Rescues Life,Movie,Dramas,2025-12-02,Central,55+,Smart TV,57.0,61,0.93,False,Netflix
+25441,3814,s6052,A Patch of Fog,Movie,Dramas,2025-08-19,South,55+,Tablet,72.0,167,0.43,False,Netflix
+49771,4348,s3394,"ChuChu TV Kids Songs, Learning Videos & Bedtime Stories",TV Show,Kids' TV,2025-06-29,Central,55+,Smart TV,27.0,89,0.3,True,Netflix
+18128,1273,s6310,Biggie & Tupac,Movie,Documentaries,2025-11-16,Central,55+,Tablet,51.0,117,0.44,True,Netflix
+44686,4609,s737,Skater Girl,Movie,Children & Family Movies,2025-08-24,Central,55+,Tablet,55.0,104,0.53,True,Netflix
+7584,627,s2323,Homemade,TV Show,International TV Shows,2025-03-11,South,55+,Tablet,11.0,36,0.31,False,Netflix
+48261,1295,s160,Love in a Puff,Movie,Comedies,2025-11-23,Central,55+,Laptop,62.0,104,0.6,True,Netflix
+12551,4766,s3438,Ultramarine Magmell,TV Show,Anime Series,2025-03-05,North,55+,Tablet,31.0,67,0.46,False,Netflix
+13320,2148,s4965,Trailer Park Boys,TV Show,Classic & Cult TV,2025-03-24,West,55+,Laptop,11.0,22,0.5,False,Netflix
+5545,4585,s3575,Simon Amstell: Set Free,Movie,Stand-Up Comedy,2025-02-19,North,55+,Mobile,20.0,40,0.5,False,Netflix
+36429,4342,s443,Johnny Test,TV Show,Kids' TV,2025-06-12,East,55+,Smart TV,12.0,20,0.6,False,Netflix
+45381,2239,s5991,14 Blades,Movie,Action & Adventure,2025-06-06,West,55+,Tablet,120.0,131,0.92,False,Netflix
+10719,170,s7875,Road to Sangam,Movie,Dramas,2025-11-12,East,55+,Laptop,22.0,47,0.47,False,Netflix
+27462,1034,s5276,Heroin(e),Movie,Documentaries,2025-12-01,West,55+,Laptop,29.0,111,0.26,False,Netflix
+35820,3866,s8697,War Horse,Movie,Dramas,2025-07-10,East,55+,Smart TV,138.0,146,0.95,False,Netflix
+24155,3301,s7888,Rolling Papers,Movie,Documentaries,2025-11-24,West,55+,Tablet,90.0,112,0.8,False,Netflix
+31189,2295,s2526,Parasyte: The Maxim,TV Show,Anime Series,2025-02-06,Central,55+,Smart TV,16.0,23,0.7,False,Netflix
+33047,1765,s1211,Love Alarm,TV Show,International TV Shows,2025-11-24,East,55+,Mobile,6.0,24,0.25,False,Netflix
+6655,3715,s8298,The Figurine (Araromire),Movie,Horror Movies,2025-01-10,South,55+,Mobile,58.0,87,0.67,False,Netflix
+37638,1628,s8230,The Bucket List,Movie,Comedies,2025-07-23,Central,55+,Smart TV,78.0,148,0.53,False,Netflix
+44465,3322,s4858,Inspector Gadget,TV Show,Crime TV Shows,2025-09-15,North,55+,Laptop,45.0,90,0.5,False,Netflix
+24978,2668,s7380,Magnus,Movie,Children & Family Movies,2025-06-13,West,55+,Laptop,156.0,169,0.92,False,Netflix
+18395,691,s1783,Suburra: Blood on Rome,TV Show,Crime TV Shows,2025-05-19,South,55+,Tablet,18.0,38,0.47,False,Netflix
+7920,2747,s6054,A Princess for Christmas,Movie,Children & Family Movies,2025-08-26,West,55+,Mobile,42.0,95,0.44,False,Netflix
+49938,2790,s8263,The Curse of Oak Island,TV Show,Docuseries,2025-11-16,South,55+,Smart TV,51.0,58,0.88,True,Netflix
+49623,2424,s2254,Japan Sinks: 2020,TV Show,Anime Series,2025-11-30,South,55+,Smart TV,10.0,22,0.45,True,Netflix
+48543,2759,s26,Love on the Spectrum,TV Show,Docuseries,2025-09-19,Central,55+,Mobile,12.0,29,0.41,False,Netflix
+31279,3710,s5099,Pokémon: Indigo League,TV Show,Anime Series,2025-08-15,West,55+,Laptop,17.0,31,0.55,False,Netflix
+37191,823,s3995,Vince and Kath and James,Movie,International Movies,2025-01-12,West,55+,Laptop,110.0,132,0.83,True,Netflix
+16100,3250,s6319,Bitten,TV Show,International TV Shows,2025-04-24,West,55+,Laptop,6.0,16,0.38,False,Netflix
+14108,3201,s2434,Andaleeb El Dokki,Movie,Comedies,2025-09-22,South,55+,Tablet,167.0,178,0.94,False,Netflix
+44482,3937,s5583,Amy Schumer: The Leather Special,Movie,Stand-Up Comedy,2025-11-28,East,55+,Smart TV,53.0,148,0.36,False,Netflix
+44198,1535,s4988,Steel Rain,Movie,Action & Adventure,2025-08-24,North,55+,Tablet,23.0,45,0.51,True,Netflix
+21903,53,s2258,Mucho Mucho Amor: The Legend of Walter Mercado,Movie,Documentaries,2025-06-01,West,55+,Tablet,153.0,174,0.88,True,Netflix
+9362,1047,s872,Sardar Ka Grandson,Movie,Comedies,2025-04-23,South,55+,Smart TV,121.0,175,0.69,False,Netflix
+39863,1922,s1959,The Chef Show,TV Show,Docuseries,2025-07-14,South,55+,Smart TV,29.0,47,0.62,False,Netflix
+23694,9,s4926,The Chalet,TV Show,Crime TV Shows,2025-04-15,Central,55+,Laptop,36.0,65,0.55,False,Netflix
+7334,3825,s6799,Free Willy,Movie,Children & Family Movies,2025-04-18,East,55+,Smart TV,55.0,86,0.64,False,Netflix
+39454,4235,s4088,Paris Is Us,Movie,Dramas,2025-10-03,West,55+,Smart TV,129.0,133,0.97,False,Netflix
+49433,9,s99,Octonauts: Above & Beyond,TV Show,British TV Shows,2025-09-21,Central,55+,Mobile,50.0,52,0.96,True,Netflix
+27956,2063,s4455,Oye Lucky! Lucky Oye!,Movie,Comedies,2025-09-04,West,55+,Tablet,42.0,53,0.79,False,Netflix
+6408,1397,s5319,Death Note,Movie,Horror Movies,2025-04-13,South,55+,Laptop,52.0,56,0.93,True,Netflix
+41869,335,s8535,The Tribes of Palos Verdes,Movie,Dramas,2025-07-25,North,55+,Tablet,120.0,127,0.94,False,Netflix
+8986,886,s4040,Starting Over Again,Movie,Dramas,2025-05-21,North,55+,Laptop,101.0,174,0.58,False,Netflix
+17402,1937,s3904,Someone Great,Movie,Comedies,2025-06-01,Central,55+,Tablet,63.0,98,0.64,True,Netflix
+49534,2215,s2529,Strangers from Hell,TV Show,International TV Shows,2025-06-06,North,55+,Smart TV,28.0,57,0.49,False,Netflix
+21573,2424,s6870,Goldstone,Movie,Thrillers,2025-12-26,South,55+,Mobile,90.0,124,0.73,False,Netflix
+49785,2868,s1774,Zumbo's Just Desserts,TV Show,International TV Shows,2025-07-13,Central,55+,Smart TV,32.0,50,0.64,True,Netflix
+48718,2925,s3403,"Love, Surreal and Odd",Movie,Comedies,2025-08-17,West,55+,Tablet,36.0,98,0.37,True,Netflix
+12815,715,s637,The Ice Road,Movie,Action & Adventure,2025-04-03,West,55+,Smart TV,42.0,91,0.46,False,Netflix
+32555,4533,s692,So Not Worth It,TV Show,International TV Shows,2025-10-08,East,55+,Mobile,16.0,66,0.24,False,Netflix
+2549,3618,s1025,Arlo the Alligator Boy,Movie,Children & Family Movies,2025-01-12,East,55+,Mobile,90.0,98,0.92,True,Netflix
+38630,4820,s6534,Cool Hand Luke,Movie,Classic Movies,2025-09-13,South,55+,Tablet,58.0,55,1.0,True,Netflix
+39040,3918,s4356,Happy as Lazzaro,Movie,Dramas,2025-09-29,East,55+,Tablet,124.0,145,0.86,False,Netflix
+23558,1408,s3917,Rainbow Jelly,Movie,Dramas,2025-02-24,Central,55+,Smart TV,65.0,96,0.68,False,Netflix
+7007,442,s6125,Alpha and Omega 2: A Howl-iday Adventure,Movie,Children & Family Movies,2025-08-19,East,55+,Mobile,91.0,112,0.81,False,Netflix
+25898,2520,s8265,The Damned Rain,Movie,Dramas,2025-02-14,Central,55+,Smart TV,67.0,106,0.63,False,Netflix
+15324,3765,s7065,Incomplete,Movie,Dramas,2025-08-13,Central,55+,Laptop,127.0,162,0.78,False,Netflix
+39554,2721,s6540,Covered: Alive in Asia,Movie,Documentaries,2025-07-02,East,55+,Tablet,46.0,81,0.57,False,Netflix
+18963,4779,s1320,Xico's Journey,Movie,Children & Family Movies,2025-11-16,West,55+,Smart TV,58.0,75,0.77,True,Netflix
+11346,3508,s739,Trese After Dark,Movie,Anime Features,2025-08-05,North,55+,Tablet,35.0,91,0.38,False,Netflix
+15437,3309,s7880,Rocky,Movie,Action & Adventure,2025-01-03,East,55+,Mobile,17.0,45,0.38,False,Netflix
+14911,4301,s6355,Bolt,Movie,Children & Family Movies,2025-07-11,West,55+,Mobile,50.0,54,0.93,False,Netflix
+3695,1069,s179,The Interview,Movie,Action & Adventure,2025-02-16,East,55+,Smart TV,43.0,122,0.35,True,Netflix
+46962,2108,s5060,A Futile and Stupid Gesture,Movie,Comedies,2025-07-27,North,55+,Smart TV,37.0,65,0.57,True,Netflix
+33438,4593,s74,King of Boys,Movie,Dramas,2025-04-10,South,55+,Laptop,58.0,67,0.87,False,Netflix
+1841,596,s7434,Medium,Movie,Horror Movies,2025-04-01,East,55+,Smart TV,147.0,175,0.84,False,Netflix
+24062,2188,s4274,Perfume,TV Show,Crime TV Shows,2025-01-18,South,55+,Laptop,17.0,47,0.36,True,Netflix
+5840,4594,s7154,"Justice, My Foot!",Movie,Action & Adventure,2025-07-20,East,55+,Smart TV,111.0,156,0.71,True,Netflix
+1697,2963,s6296,Bhaage Re Mann,TV Show,International TV Shows,2025-09-30,East,55+,Tablet,42.0,48,0.88,False,Netflix
+13883,2199,s5493,"Norm Macdonald: Hitler's Dog, Gossip & Trickery",Movie,Stand-Up Comedy,2025-12-16,Central,55+,Mobile,30.0,114,0.26,False,Netflix
+14905,53,s1105,An American Girl: McKenna Shoots for the Stars,Movie,Children & Family Movies,2025-03-11,West,55+,Smart TV,101.0,162,0.62,False,Netflix
+29459,3793,s2910,Monster High: Electrified,Movie,Movies,2025-12-10,South,55+,Mobile,83.0,105,0.79,False,Netflix
+40077,41,s6318,Bitcoin Heist,Movie,Action & Adventure,2025-10-15,South,55+,Mobile,72.0,147,0.49,False,Netflix
+10642,2006,s1246,Word Party,TV Show,Kids' TV,2025-10-12,Central,55+,Mobile,17.0,28,0.61,True,Netflix
+11883,2478,s1930,Man with a Plan,TV Show,TV Comedies,2025-09-20,North,55+,Tablet,23.0,44,0.52,True,Netflix
+43673,1065,s1557,A Trash Truck Christmas,Movie,Children & Family Movies,2025-02-09,Central,55+,Laptop,27.0,43,0.63,True,Netflix
+17679,3315,s2787,A Life of Speed: The Juan Manuel Fangio Story,Movie,Documentaries,2025-10-21,East,55+,Smart TV,48.0,128,0.38,False,Netflix
+35901,2509,s6891,Grand Hotel,TV Show,International TV Shows,2025-09-23,West,55+,Smart TV,39.0,70,0.56,False,Netflix
+8674,1863,s8566,The World's Most Wanted Animal,Movie,Documentaries,2025-06-23,West,55+,Smart TV,127.0,134,0.95,False,Netflix
+9222,632,s732,Love (ft. Marriage and Divorce),TV Show,International TV Shows,2025-08-03,East,55+,Mobile,11.0,22,0.5,True,Netflix
+25366,2174,s6230,Bangkok Hell,Movie,Dramas,2025-08-01,West,55+,Tablet,50.0,157,0.32,False,Netflix
+46911,2081,s4945,Fary Is the New Black,Movie,Stand-Up Comedy,2025-02-24,East,55+,Tablet,16.0,39,0.41,False,Netflix
+49172,4990,s739,Trese After Dark,Movie,Anime Features,2025-02-16,South,55+,Smart TV,51.0,178,0.29,True,Netflix
+27062,1273,s4349,SDU: Sex Duties Unit,Movie,Comedies,2025-11-24,Central,55+,Smart TV,69.0,107,0.64,False,Netflix
+13204,2300,s6473,Chittagong,Movie,Dramas,2025-05-28,South,55+,Tablet,43.0,54,0.8,False,Netflix
+22103,2574,s5366,Vexed,TV Show,British TV Shows,2025-06-16,Central,55+,Tablet,26.0,62,0.42,False,Netflix
+3352,3485,s2412,Before I Fall,Movie,Dramas,2025-02-26,South,55+,Tablet,47.0,76,0.62,False,Netflix
