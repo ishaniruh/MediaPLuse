@@ -1,22 +1,51 @@
 
 import sqlite3
-from pathlib import Path
-from typing import Any
+import joblib
+import pandas as pd
 
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, Query
+from pydantic import BaseModel, Field
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+
 DB_PATH = BASE_DIR / "data" / "mediapulse.db"
+MODEL_PATH = BASE_DIR / "models" / "completion_model.pkl"
+
+
+# Load ML Model
+try:
+    completion_model = joblib.load(MODEL_PATH)
+    print("Completion prediction model loaded successfully!")
+
+except Exception as error:
+    completion_model = None
+    print(f"Model loading error: {error}")
+
 
 app = FastAPI(
     title="MediaPulse API",
-    description="Media Audience Analytics and Viewership Insights API",
-    version="1.0.0"
+    description="Media Audience Analytics and ML Prediction API",
+    version="2.0.0"
 )
 
 
+# Prediction Input Schema
+class PredictionInput(BaseModel):
+    genre: str
+    content_type: str
+    region: str
+    age_group: str
+    device: str
+    content_duration_minutes: float = Field(gt=0)
+    is_weekend: int = Field(ge=0, le=1)
+    platform: str
+
+
+# Database Connection
 def get_connection():
+
     if not DB_PATH.exists():
         raise HTTPException(
             status_code=503,
@@ -25,10 +54,12 @@ def get_connection():
 
     connection = sqlite3.connect(DB_PATH)
     connection.row_factory = sqlite3.Row
+
     return connection
 
 
 def get_tables():
+
     with get_connection() as conn:
         rows = conn.execute(
             "SELECT name FROM sqlite_master WHERE type='table'"
@@ -38,6 +69,7 @@ def get_tables():
 
 
 def read_table(table_name: str, limit: int = 1000):
+
     allowed_tables = get_tables()
 
     if table_name not in allowed_tables:
@@ -60,6 +92,7 @@ def table_exists(table_name: str):
 
 
 def require_table(table_name: str):
+
     if not table_exists(table_name):
         raise HTTPException(
             status_code=404,
@@ -67,26 +100,34 @@ def require_table(table_name: str):
         )
 
 
+# Home Endpoint
 @app.get("/")
 def home():
+
     return {
         "project": "MediaPulse",
         "message": "MediaPulse API is running",
-        "version": "1.0.0"
+        "version": "2.0.0"
     }
 
 
+# Health Check
 @app.get("/health")
 def health():
+
     try:
         tables = get_tables()
+
         return {
             "status": "healthy",
             "database": "connected",
-            "tables_available": len(tables)
+            "tables_available": len(tables),
+            "ml_model_loaded": completion_model is not None
         }
+
     except HTTPException:
         raise
+
     except Exception as error:
         raise HTTPException(
             status_code=503,
@@ -94,18 +135,23 @@ def health():
         )
 
 
+# List Tables
 @app.get("/tables")
 def list_tables():
+
     return {
         "tables": get_tables()
     }
 
 
+# KPI Endpoint
 @app.get("/kpis")
 def get_kpis():
+
     require_table("viewing_events")
 
     with get_connection() as conn:
+
         row = conn.execute("""
             SELECT
                 COUNT(*) AS total_views,
@@ -129,39 +175,96 @@ def get_kpis():
     }
 
 
+# Region Analytics
 @app.get("/regions")
 def get_regions():
+
     return read_table("spark_region_summary")
 
 
+# Genre Analytics
 @app.get("/genres")
 def get_genres():
+
     return read_table("spark_genre_summary")
 
 
+# Device Analytics
 @app.get("/devices")
 def get_devices():
+
     return read_table("spark_device_summary")
 
 
+# Viewer Segments
 @app.get("/segments")
 def get_segments(
     limit: int = Query(default=100, ge=1, le=1000)
 ):
+
     return read_table("viewer_segments", limit)
 
 
 @app.get("/segments/summary")
 def get_segment_summary():
+
     return read_table("segment_summary")
 
 
+# Read Table Data
 @app.get("/tables/{table_name}")
 def get_table_data(
     table_name: str,
     limit: int = Query(default=100, ge=1, le=1000)
 ):
+
     return {
         "table": table_name,
         "data": read_table(table_name, limit)
     }
+
+
+# ML Prediction Endpoint
+@app.post("/predict")
+def predict_completion(data: PredictionInput):
+
+    if completion_model is None:
+        raise HTTPException(
+            status_code=503,
+            detail="ML model is not available."
+        )
+
+    try:
+
+        input_data = pd.DataFrame([{
+            "genre": data.genre,
+            "content_type": data.content_type,
+            "region": data.region,
+            "age_group": data.age_group,
+            "device": data.device,
+            "content_duration_minutes":
+                data.content_duration_minutes,
+            "is_weekend": data.is_weekend,
+            "platform": data.platform
+        }])
+
+        prediction = completion_model.predict(input_data)[0]
+
+        prediction = max(0, min(1, float(prediction)))
+
+        return {
+            "model": "Gradient Boosting",
+            "predicted_completion_rate": round(
+                prediction, 4
+            ),
+            "predicted_completion_percentage": round(
+                prediction * 100, 2
+            )
+        }
+
+    except Exception as error:
+
+        raise HTTPException(
+            status_code=500,
+            detail=str(error)
+        )
