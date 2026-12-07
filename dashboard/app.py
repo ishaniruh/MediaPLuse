@@ -13,7 +13,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://mediapulse-api-mvdc.onrender.com"
 
 ML_DATA_PATH = (
     BASE_DIR
